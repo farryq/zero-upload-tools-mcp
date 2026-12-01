@@ -1,0 +1,2558 @@
+[
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "1099-tax-calculator",
+    "name": "1099 Tax Calculator",
+    "category": "Core Tax",
+    "description": "Calculate your 2025/2026 federal income tax, 15.3% self-employment tax, QBI deduction, and state tax on 1099 income. 100% local in your browser — zero uploads.",
+    "url": "https://1099calc.pages.dev/tools/1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "self-employment-tax-calculator",
+    "name": "Self-Employment Tax Calculator",
+    "category": "Core Tax",
+    "description": "Calculate your exact 15.3% IRS Schedule SE tax, 92.35% taxable base, Social Security wage cap ($176,100), and 50% deduction. 100% local — no upload.",
+    "url": "https://1099calc.pages.dev/tools/self-employment-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "quarterly-estimated-tax-calculator",
+    "name": "Quarterly Estimated Tax Calculator",
+    "category": "Core Tax",
+    "description": "Calculate IRS Form 1040-ES quarterly tax payments and safe harbor amounts with exact Q1–Q4 deadlines. Runs 100% locally in your browser with zero uploads.",
+    "url": "https://1099calc.pages.dev/tools/quarterly-estimated-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "w2-vs-1099-calculator",
+    "name": "W-2 vs 1099 Calculator",
+    "category": "Core Tax",
+    "description": "Compare W-2 employee salary + benefits against a 1099 contractor offer after FICA, SE tax, QBI, and state taxes. 100% local calculation with zero uploads.",
+    "url": "https://1099calc.pages.dev/tools/w2-vs-1099-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "qbi-deduction-calculator",
+    "name": "QBI Deduction Calculator",
+    "category": "Core Tax",
+    "description": "Calculate your Section 199A 20% Qualified Business Income deduction and exact federal tax savings for 2025/2026. 100% browser-local — zero upload.",
+    "url": "https://1099calc.pages.dev/tools/qbi-deduction-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "freelance-rate-calculator",
+    "name": "Freelance Rate Calculator",
+    "category": "Pay & Rates",
+    "description": "Work backward from your desired take-home income, business expenses, tax rate, and billable hours to find your minimum freelance hourly rate. 100% local.",
+    "url": "https://1099calc.pages.dev/tools/freelance-rate-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "hourly-to-salary-calculator",
+    "name": "Hourly to Salary Calculator",
+    "category": "Pay & Rates",
+    "description": "Convert your hourly wage into weekly, monthly, and annual gross salary plus estimated after-tax take-home pay for W-2 or 1099. 100% local — no upload.",
+    "url": "https://1099calc.pages.dev/tools/hourly-to-salary-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "salary-to-hourly-calculator",
+    "name": "Salary to Hourly Calculator",
+    "category": "Pay & Rates",
+    "description": "Convert annual salary to hourly, daily, weekly, and monthly pay while adjusting for actual hours worked and unpaid vacation. 100% browser-local.",
+    "url": "https://1099calc.pages.dev/tools/salary-to-hourly-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "overtime-pay-calculator",
+    "name": "Overtime Pay Calculator",
+    "category": "Pay & Rates",
+    "description": "Calculate 1.5x time-and-a-half overtime, 2x double-time pay, total gross paycheck, and blended hourly rate instantly. 100% local in your browser.",
+    "url": "https://1099calc.pages.dev/tools/overtime-pay-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "bonus-tax-calculator",
+    "name": "Bonus Tax Calculator",
+    "category": "Pay & Rates",
+    "description": "See how much of your bonus you actually keep after 22% IRS supplemental withholding, FICA, and state taxes. 100% browser-local — zero uploads.",
+    "url": "https://1099calc.pages.dev/tools/bonus-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "s-corp-vs-llc-tax-calculator",
+    "name": "S-Corp vs LLC Tax Calculator",
+    "category": "Deductions & Business",
+    "description": "Compare Sole Proprietor / LLC self-employment tax against S-Corp reasonable salary + distributions after payroll costs. 100% local — zero uploads.",
+    "url": "https://1099calc.pages.dev/tools/s-corp-vs-llc-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "home-office-deduction-calculator",
+    "name": "Home Office Deduction Calculator",
+    "category": "Deductions & Business",
+    "description": "Compare the IRS Simplified Home Office Deduction ($5/sq ft up to $1,500) vs Actual Expense Method (Form 8829) and see your tax savings. 100% local.",
+    "url": "https://1099calc.pages.dev/tools/home-office-deduction-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "mileage-deduction-calculator",
+    "name": "Mileage Deduction Calculator",
+    "category": "Deductions & Business",
+    "description": "Calculate your 2025 IRS standard business mileage deduction ($0.70/mile) and real tax savings for freelancers and gig drivers. 100% local — no upload.",
+    "url": "https://1099calc.pages.dev/tools/mileage-deduction-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "solo-401k-contribution-calculator",
+    "name": "Solo 401(k) Calculator",
+    "category": "Deductions & Business",
+    "description": "Calculate your maximum 2025 Solo 401(k) employee ($23,500) + employer profit-sharing contribution, age 50+ catch-up, and tax savings. 100% browser-local.",
+    "url": "https://1099calc.pages.dev/tools/solo-401k-contribution-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "youtube-creator-tax-calculator",
+    "name": "YouTube & Creator Tax Calculator",
+    "category": "Deductions & Business",
+    "description": "Calculate taxes on YouTube AdSense, sponsorships, affiliate income, and creator gear write-offs. 100% browser-local — zero income data uploaded.",
+    "url": "https://1099calc.pages.dev/tools/youtube-creator-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "uber-doordash-tax-calculator",
+    "name": "Uber & DoorDash Tax Calculator",
+    "category": "Deductions & Business",
+    "description": "Calculate Uber, Lyft, DoorDash, and Instacart 1099 taxes with automatic $0.70/mile IRS mileage deductions. 100% browser-local — zero uploads.",
+    "url": "https://1099calc.pages.dev/tools/uber-doordash-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "alabama-1099-tax-calculator",
+    "name": "Alabama 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate Alabama state income tax (2%–5% progressive), federal income tax, and 15.3% self-employment tax on 1099 income. 100% browser-local — no upload.",
+    "url": "https://1099calc.pages.dev/tools/alabama-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "alaska-1099-tax-calculator",
+    "name": "Alaska 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate Alaska 1099 federal income tax and 15.3% self-employment tax with 0% Alaska state income tax. 100% browser-local — zero uploads.",
+    "url": "https://1099calc.pages.dev/tools/alaska-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "arizona-1099-tax-calculator",
+    "name": "Arizona 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate Arizona state income tax (2.5% flat), federal income tax, and 15.3% self-employment tax on 1099 income. 100% browser-local — no upload.",
+    "url": "https://1099calc.pages.dev/tools/arizona-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "arkansas-1099-tax-calculator",
+    "name": "Arkansas 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate Arkansas state income tax (2%–3.9% progressive), federal income tax, and 15.3% self-employment tax on 1099 income. 100% browser-local — no upload.",
+    "url": "https://1099calc.pages.dev/tools/arkansas-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "california-1099-tax-calculator",
+    "name": "California 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate California state income tax (1%–13.3%), federal income tax, and 15.3% self-employment tax on 1099 income. 100% browser-local — zero upload.",
+    "url": "https://1099calc.pages.dev/tools/california-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "colorado-1099-tax-calculator",
+    "name": "Colorado 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate Colorado's 4.4% flat state income tax, federal income tax, and 15.3% self-employment tax on 1099 income. 100% browser-local — zero upload.",
+    "url": "https://1099calc.pages.dev/tools/colorado-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "connecticut-1099-tax-calculator",
+    "name": "Connecticut 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate Connecticut state income tax (2%–6.99% progressive), federal income tax, and 15.3% self-employment tax on 1099 income. 100% browser-local — no uploa",
+    "url": "https://1099calc.pages.dev/tools/connecticut-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "delaware-1099-tax-calculator",
+    "name": "Delaware 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate Delaware state income tax (2.2%–6.6% progressive), federal income tax, and 15.3% self-employment tax on 1099 income. 100% browser-local — no upload.",
+    "url": "https://1099calc.pages.dev/tools/delaware-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "florida-1099-tax-calculator",
+    "name": "Florida 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Estimate your Florida 1099 federal income tax, 15.3% self-employment tax, and quarterly 1040-ES payments with 0% Florida state income tax. 100% local.",
+    "url": "https://1099calc.pages.dev/tools/florida-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "georgia-1099-tax-calculator",
+    "name": "Georgia 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate Georgia's 5.39% flat state income tax, federal income tax, and 15.3% self-employment tax on 1099 earnings. 100% browser-local — no upload.",
+    "url": "https://1099calc.pages.dev/tools/georgia-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "hawaii-1099-tax-calculator",
+    "name": "Hawaii 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate Hawaii state income tax (1.4%–11% progressive), federal income tax, and 15.3% self-employment tax on 1099 income. 100% browser-local — no upload.",
+    "url": "https://1099calc.pages.dev/tools/hawaii-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "idaho-1099-tax-calculator",
+    "name": "Idaho 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate Idaho state income tax (5.695% flat), federal income tax, and 15.3% self-employment tax on 1099 income. 100% browser-local — no upload.",
+    "url": "https://1099calc.pages.dev/tools/idaho-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "illinois-1099-tax-calculator",
+    "name": "Illinois 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate Illinois 4.95% flat state income tax, federal income tax, and 15.3% self-employment tax on 1099 earnings. 100% browser-local — no upload.",
+    "url": "https://1099calc.pages.dev/tools/illinois-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "indiana-1099-tax-calculator",
+    "name": "Indiana 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate Indiana state income tax (3.0% flat), federal income tax, and 15.3% self-employment tax on 1099 income. 100% browser-local — no upload.",
+    "url": "https://1099calc.pages.dev/tools/indiana-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "iowa-1099-tax-calculator",
+    "name": "Iowa 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate Iowa state income tax (3.8% flat), federal income tax, and 15.3% self-employment tax on 1099 income. 100% browser-local — no upload.",
+    "url": "https://1099calc.pages.dev/tools/iowa-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "kansas-1099-tax-calculator",
+    "name": "Kansas 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate Kansas state income tax (5.2%–5.58% progressive), federal income tax, and 15.3% self-employment tax on 1099 income. 100% browser-local — no upload.",
+    "url": "https://1099calc.pages.dev/tools/kansas-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "kentucky-1099-tax-calculator",
+    "name": "Kentucky 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate Kentucky state income tax (4.0% flat), federal income tax, and 15.3% self-employment tax on 1099 income. 100% browser-local — no upload.",
+    "url": "https://1099calc.pages.dev/tools/kentucky-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "louisiana-1099-tax-calculator",
+    "name": "Louisiana 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate Louisiana state income tax (3.0% flat), federal income tax, and 15.3% self-employment tax on 1099 income. 100% browser-local — no upload.",
+    "url": "https://1099calc.pages.dev/tools/louisiana-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "maine-1099-tax-calculator",
+    "name": "Maine 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate Maine state income tax (5.8%–7.15% progressive), federal income tax, and 15.3% self-employment tax on 1099 income. 100% browser-local — no upload.",
+    "url": "https://1099calc.pages.dev/tools/maine-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "maryland-1099-tax-calculator",
+    "name": "Maryland 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate Maryland state income tax (2%–5.75% progressive), federal income tax, and 15.3% self-employment tax on 1099 income. 100% browser-local — no upload.",
+    "url": "https://1099calc.pages.dev/tools/maryland-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "massachusetts-1099-tax-calculator",
+    "name": "Massachusetts 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate Massachusetts 5% flat income tax (+ 4% millionaire surtax), federal tax, and 15.3% SE tax on 1099 income. 100% browser-local — no upload.",
+    "url": "https://1099calc.pages.dev/tools/massachusetts-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "michigan-1099-tax-calculator",
+    "name": "Michigan 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate Michigan state income tax (4.25% flat), federal income tax, and 15.3% self-employment tax on 1099 income. 100% browser-local — no upload.",
+    "url": "https://1099calc.pages.dev/tools/michigan-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "minnesota-1099-tax-calculator",
+    "name": "Minnesota 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate Minnesota state income tax (5.35%–9.85% progressive), federal income tax, and 15.3% self-employment tax on 1099 income. 100% browser-local — no uplo",
+    "url": "https://1099calc.pages.dev/tools/minnesota-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "mississippi-1099-tax-calculator",
+    "name": "Mississippi 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate Mississippi state income tax (4.4% flat), federal income tax, and 15.3% self-employment tax on 1099 income. 100% browser-local — no upload.",
+    "url": "https://1099calc.pages.dev/tools/mississippi-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "missouri-1099-tax-calculator",
+    "name": "Missouri 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate Missouri state income tax (2%–4.7% progressive), federal income tax, and 15.3% self-employment tax on 1099 income. 100% browser-local — no upload.",
+    "url": "https://1099calc.pages.dev/tools/missouri-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "montana-1099-tax-calculator",
+    "name": "Montana 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate Montana state income tax (4.7%–5.9% progressive), federal income tax, and 15.3% self-employment tax on 1099 income. 100% browser-local — no upload.",
+    "url": "https://1099calc.pages.dev/tools/montana-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "nebraska-1099-tax-calculator",
+    "name": "Nebraska 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate Nebraska state income tax (2.46%–5.20% progressive), federal income tax, and 15.3% self-employment tax on 1099 income. 100% browser-local — no uploa",
+    "url": "https://1099calc.pages.dev/tools/nebraska-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "nevada-1099-tax-calculator",
+    "name": "Nevada 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate Nevada 1099 federal income tax and 15.3% self-employment tax with 0% Nevada state income tax. 100% browser-local — zero uploads.",
+    "url": "https://1099calc.pages.dev/tools/nevada-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "new-hampshire-1099-tax-calculator",
+    "name": "New Hampshire 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate New Hampshire 1099 federal income tax and 15.3% self-employment tax with 0% New Hampshire state income tax. 100% browser-local — zero uploads.",
+    "url": "https://1099calc.pages.dev/tools/new-hampshire-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "new-jersey-1099-tax-calculator",
+    "name": "New Jersey 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate New Jersey progressive state income tax (1.4%–10.75%), federal tax, and 15.3% self-employment tax on 1099 income. 100% browser-local.",
+    "url": "https://1099calc.pages.dev/tools/new-jersey-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "new-mexico-1099-tax-calculator",
+    "name": "New Mexico 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate New Mexico state income tax (1.5%–5.9% progressive), federal income tax, and 15.3% self-employment tax on 1099 income. 100% browser-local — no uploa",
+    "url": "https://1099calc.pages.dev/tools/new-mexico-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "new-york-1099-tax-calculator",
+    "name": "New York & NYC 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate New York State (4%–10.9%), NYC local resident tax (~3.876%), federal tax, and 15.3% SE tax on 1099 income. 100% browser-local — no upload.",
+    "url": "https://1099calc.pages.dev/tools/new-york-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "north-carolina-1099-tax-calculator",
+    "name": "North Carolina 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Estimate North Carolina's 4.25% flat state income tax, federal income tax, and 15.3% self-employment tax on 1099 earnings. 100% browser-local.",
+    "url": "https://1099calc.pages.dev/tools/north-carolina-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "north-dakota-1099-tax-calculator",
+    "name": "North Dakota 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate North Dakota state income tax (0%–2.5% progressive), federal income tax, and 15.3% self-employment tax on 1099 income. 100% browser-local — no uploa",
+    "url": "https://1099calc.pages.dev/tools/north-dakota-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "ohio-1099-tax-calculator",
+    "name": "Ohio 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate Ohio state income tax (0%–3.5% progressive), federal income tax, and 15.3% self-employment tax on 1099 income. 100% browser-local — no upload.",
+    "url": "https://1099calc.pages.dev/tools/ohio-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "oklahoma-1099-tax-calculator",
+    "name": "Oklahoma 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate Oklahoma state income tax (0.25%–4.75% progressive), federal income tax, and 15.3% self-employment tax on 1099 income. 100% browser-local — no uploa",
+    "url": "https://1099calc.pages.dev/tools/oklahoma-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "oregon-1099-tax-calculator",
+    "name": "Oregon 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate Oregon state income tax (4.75%–9.9% progressive), federal income tax, and 15.3% self-employment tax on 1099 income. 100% browser-local — no upload.",
+    "url": "https://1099calc.pages.dev/tools/oregon-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "pennsylvania-1099-tax-calculator",
+    "name": "Pennsylvania 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate Pennsylvania's 3.07% flat state tax, federal income tax, and 15.3% self-employment tax on 1099 income. 100% local in your browser.",
+    "url": "https://1099calc.pages.dev/tools/pennsylvania-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "rhode-island-1099-tax-calculator",
+    "name": "Rhode Island 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate Rhode Island state income tax (3.75%–5.99% progressive), federal income tax, and 15.3% self-employment tax on 1099 income. 100% browser-local — no u",
+    "url": "https://1099calc.pages.dev/tools/rhode-island-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "south-carolina-1099-tax-calculator",
+    "name": "South Carolina 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate South Carolina state income tax (0%–6.2% progressive), federal income tax, and 15.3% self-employment tax on 1099 income. 100% browser-local — no upl",
+    "url": "https://1099calc.pages.dev/tools/south-carolina-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "south-dakota-1099-tax-calculator",
+    "name": "South Dakota 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate South Dakota 1099 federal income tax and 15.3% self-employment tax with 0% South Dakota state income tax. 100% browser-local — zero uploads.",
+    "url": "https://1099calc.pages.dev/tools/south-dakota-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "tennessee-1099-tax-calculator",
+    "name": "Tennessee 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate Tennessee 1099 federal income tax and 15.3% self-employment tax with 0% Tennessee state income tax. 100% browser-local — zero uploads.",
+    "url": "https://1099calc.pages.dev/tools/tennessee-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "texas-1099-tax-calculator",
+    "name": "Texas 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate your Texas 1099 federal income tax and 15.3% self-employment tax with 0% Texas state income tax. 100% browser-local — zero uploads.",
+    "url": "https://1099calc.pages.dev/tools/texas-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "utah-1099-tax-calculator",
+    "name": "Utah 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate Utah state income tax (4.55% flat), federal income tax, and 15.3% self-employment tax on 1099 income. 100% browser-local — no upload.",
+    "url": "https://1099calc.pages.dev/tools/utah-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "vermont-1099-tax-calculator",
+    "name": "Vermont 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate Vermont state income tax (3.35%–8.75% progressive), federal income tax, and 15.3% self-employment tax on 1099 income. 100% browser-local — no upload",
+    "url": "https://1099calc.pages.dev/tools/vermont-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "virginia-1099-tax-calculator",
+    "name": "Virginia 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate Virginia state income tax (2%–5.75% progressive), federal income tax, and 15.3% self-employment tax on 1099 income. 100% browser-local — no upload.",
+    "url": "https://1099calc.pages.dev/tools/virginia-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "washington-1099-tax-calculator",
+    "name": "Washington 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate Washington state 1099 federal income tax and 15.3% self-employment tax with 0% state personal income tax. 100% browser-local — zero uploads.",
+    "url": "https://1099calc.pages.dev/tools/washington-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "dc-1099-tax-calculator",
+    "name": "Washington, D.C. 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate Washington, D.C. state income tax (4%–10.75% progressive), federal income tax, and 15.3% self-employment tax on 1099 income. 100% browser-local — no",
+    "url": "https://1099calc.pages.dev/tools/dc-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "west-virginia-1099-tax-calculator",
+    "name": "West Virginia 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate West Virginia state income tax (2.22%–4.82% progressive), federal income tax, and 15.3% self-employment tax on 1099 income. 100% browser-local — no ",
+    "url": "https://1099calc.pages.dev/tools/west-virginia-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "wisconsin-1099-tax-calculator",
+    "name": "Wisconsin 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate Wisconsin state income tax (3.5%–7.65% progressive), federal income tax, and 15.3% self-employment tax on 1099 income. 100% browser-local — no uploa",
+    "url": "https://1099calc.pages.dev/tools/wisconsin-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "wyoming-1099-tax-calculator",
+    "name": "Wyoming 1099 Tax Calculator",
+    "category": "State 1099 Tax",
+    "description": "Calculate Wyoming 1099 federal income tax and 15.3% self-employment tax with 0% Wyoming state income tax. 100% browser-local — zero uploads.",
+    "url": "https://1099calc.pages.dev/tools/wyoming-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "1099-nec-vs-1099-k-tax-calculator",
+    "name": "1099-NEC vs 1099-K Tax Calculator",
+    "category": "Core Tax",
+    "description": "Combine 1099-NEC client income and 1099-K PayPal/Venmo/Stripe payments without double-taxation. Deduct personal transfers and estimate 2025 SE & income tax.",
+    "url": "https://1099calc.pages.dev/tools/1099-nec-vs-1099-k-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "side-hustle-tax-calculator",
+    "name": "W-2 + Side Hustle 1099 Tax Calculator",
+    "category": "Core Tax",
+    "description": "Calculate exact extra taxes on your 1099 side hustle on top of a W-2 day job. Accounts for marginal bracket stacking and the $176,100 Social Security cap.",
+    "url": "https://1099calc.pages.dev/tools/side-hustle-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "llc-tax-calculator",
+    "name": "LLC Tax Calculator (Single & Multi-Member)",
+    "category": "Core Tax",
+    "description": "Estimate 2025/2026 federal, self-employment, and state LLC taxes including ownership % splits, QBI 20% deduction, and annual state LLC franchise fees.",
+    "url": "https://1099calc.pages.dev/tools/llc-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "1099-underpayment-penalty-calculator",
+    "name": "IRS 1099 Underpayment Penalty Calculator",
+    "category": "Core Tax",
+    "description": "Estimate your IRS Form 2210 underpayment penalty for missed 1099 quarterly taxes. Check 90% current-year and 100%/110% prior-year safe harbor rules.",
+    "url": "https://1099calc.pages.dev/tools/1099-underpayment-penalty-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "net-investment-income-tax-calculator",
+    "name": "3.8% Net Investment Income Tax (NIIT) Calculator",
+    "category": "Core Tax",
+    "description": "Calculate the 3.8% Net Investment Income Tax (Form 8960) and 0.9% Additional Medicare Tax on combined 1099 freelance profit and investment income.",
+    "url": "https://1099calc.pages.dev/tools/net-investment-income-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "crypto-freelance-income-tax-calculator",
+    "name": "Crypto Freelance & Contractor Tax Calculator",
+    "category": "Core Tax",
+    "description": "Calculate 1099 self-employment tax on crypto received for freelance work plus short-term or long-term capital gains tax when sold.",
+    "url": "https://1099calc.pages.dev/tools/crypto-freelance-income-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "1099-tax-refund-vs-owed-calculator",
+    "name": "1099 Tax Owed vs Refund Estimator",
+    "category": "Core Tax",
+    "description": "Find out if you owe the IRS or get a tax refund on your 1099 income after quarterly 1040-ES payments, W-2 withholding, and tax credits.",
+    "url": "https://1099calc.pages.dev/tools/1099-tax-refund-vs-owed-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "married-freelancer-joint-vs-separate-tax-calculator",
+    "name": "Married Freelancer: Joint vs Separate Calculator",
+    "category": "Core Tax",
+    "description": "Compare Married Filing Jointly (MFJ) vs Married Filing Separately (MFS) for couples with 1099 freelance income. See 2025 bracket & QBI differences.",
+    "url": "https://1099calc.pages.dev/tools/married-freelancer-joint-vs-separate-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "1099-quarterly-safe-harbor-calculator",
+    "name": "IRS Safe Harbor Quarterly Tax Calculator",
+    "category": "Core Tax",
+    "description": "Calculate your exact minimum 1040-ES quarterly tax payment using IRS Safe Harbor rules (90% current year vs 100%/110% prior year) to avoid penalties.",
+    "url": "https://1099calc.pages.dev/tools/1099-quarterly-safe-harbor-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "freelance-project-pricing-calculator",
+    "name": "Freelance Project Quote Calculator",
+    "category": "Pay & Rates",
+    "description": "Price fixed-fee freelance projects profitably. Factor in hours, scope-creep buffer %, direct costs, 50% deposit, and 1099 tax reserve.",
+    "url": "https://1099calc.pages.dev/tools/freelance-project-pricing-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "contractor-day-rate-calculator",
+    "name": "1099 Contractor Day Rate Calculator",
+    "category": "Pay & Rates",
+    "description": "Convert your target annual take-home income into a 1099 contractor day rate, 5-day weekly rate, and monthly retainer after taxes and overhead.",
+    "url": "https://1099calc.pages.dev/tools/contractor-day-rate-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "retainer-vs-hourly-rate-calculator",
+    "name": "Monthly Retainer vs Hourly Rate Calculator",
+    "category": "Pay & Rates",
+    "description": "Compare guaranteed monthly retainer revenue against variable hourly billing with utilization risk. See which pricing model earns more per year.",
+    "url": "https://1099calc.pages.dev/tools/retainer-vs-hourly-rate-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "consulting-fee-calculator",
+    "name": "1099 Consulting Fee Calculator",
+    "category": "Pay & Rates",
+    "description": "Calculate your 1099 consulting hourly rate and monthly advisory retainer using billable capacity, overhead, tax reserve, and value multiplier.",
+    "url": "https://1099calc.pages.dev/tools/consulting-fee-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "agency-markup-margin-calculator",
+    "name": "Subcontractor Markup & Margin Calculator",
+    "category": "Pay & Rates",
+    "description": "Calculate gross margin %, markup %, payment processing fees, and net profit after taxes when billing clients for 1099 subcontractors.",
+    "url": "https://1099calc.pages.dev/tools/agency-markup-margin-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "upwork-fiverr-fee-take-home-calculator",
+    "name": "Upwork & Fiverr Fee Take-Home Calculator",
+    "category": "Pay & Rates",
+    "description": "Calculate your exact net take-home pay from Upwork (10%), Fiverr (20%), or freelance marketplaces after service fees, payout fees, and 1099 taxes.",
+    "url": "https://1099calc.pages.dev/tools/upwork-fiverr-fee-take-home-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "1099-effective-hourly-rate-calculator",
+    "name": "True Effective Hourly Rate Calculator",
+    "category": "Pay & Rates",
+    "description": "Discover your real after-tax hourly wage as a 1099 freelancer when factoring in unpaid admin/sales hours, business expenses, and self-employment tax.",
+    "url": "https://1099calc.pages.dev/tools/1099-effective-hourly-rate-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "pay-raise-vs-inflation-calculator",
+    "name": "Freelance Rate Increase & Inflation Calculator",
+    "category": "Pay & Rates",
+    "description": "Calculate how much to raise your 1099 freelance hourly rate to beat inflation and cover rising healthcare or software costs after taxes.",
+    "url": "https://1099calc.pages.dev/tools/pay-raise-vs-inflation-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "sep-ira-contribution-calculator",
+    "name": "SEP-IRA Contribution Calculator",
+    "category": "Deductions & Business",
+    "description": "Calculate your maximum 2025 SEP-IRA contribution (up to $70,000 / 20% effective SE rate) and immediate federal + state tax savings.",
+    "url": "https://1099calc.pages.dev/tools/sep-ira-contribution-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "health-insurance-deduction-calculator",
+    "name": "Self-Employed Health Insurance Deduction",
+    "category": "Deductions & Business",
+    "description": "Calculate your 2025 above-the-line self-employed health, dental, and vision insurance tax deduction (Form 7206) and net after-tax premium cost.",
+    "url": "https://1099calc.pages.dev/tools/health-insurance-deduction-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "section-179-equipment-deduction-calculator",
+    "name": "Section 179 Equipment Deduction Calculator",
+    "category": "Deductions & Business",
+    "description": "Calculate your Year-1 Section 179 tax write-off on laptops, cameras, studio gear, and business vehicles. See immediate tax savings and net gear cost.",
+    "url": "https://1099calc.pages.dev/tools/section-179-equipment-deduction-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "etsy-shopify-seller-tax-calculator",
+    "name": "Etsy & Shopify Seller 1099-K Tax Calculator",
+    "category": "Deductions & Business",
+    "description": "Calculate 1099-K taxes for Etsy, Shopify, and Amazon sellers after COGS, shipping, platform fees, ad spend, 15.3% SE tax, and 20% QBI deduction.",
+    "url": "https://1099calc.pages.dev/tools/etsy-shopify-seller-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "airbnb-short-term-rental-tax-calculator",
+    "name": "Airbnb & Short-Term Rental Tax Calculator",
+    "category": "Deductions & Business",
+    "description": "Estimate Airbnb and VRBO rental taxes after host fees, cleaning, mortgage interest, utilities, and depreciation. Compare Schedule E vs Schedule C.",
+    "url": "https://1099calc.pages.dev/tools/airbnb-short-term-rental-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "onlyfans-twitch-creator-tax-calculator",
+    "name": "OnlyFans, Twitch & Patreon Creator Tax",
+    "category": "Deductions & Business",
+    "description": "Calculate 1099-NEC taxes for OnlyFans, Twitch, and Patreon creators after the 20% platform cut, gear/promo write-offs, SE tax, and quarterly payments.",
+    "url": "https://1099calc.pages.dev/tools/onlyfans-twitch-creator-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "real-estate-agent-1099-tax-calculator",
+    "name": "Real Estate Agent 1099 Tax Calculator",
+    "category": "Deductions & Business",
+    "description": "Calculate 1099-NEC taxes for real estate agents after brokerage split, MLS/desk fees, $0.70/mile driving deduction, 15.3% SE tax, and QBI.",
+    "url": "https://1099calc.pages.dev/tools/real-estate-agent-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "1099-startup-costs-deduction-calculator",
+    "name": "Section 195 Startup Costs Deduction",
+    "category": "Deductions & Business",
+    "description": "Calculate your Year-1 IRS Section 195 startup costs deduction (up to $5,000 immediate + 180-month amortization) for a new 1099 or LLC business.",
+    "url": "https://1099calc.pages.dev/tools/1099-startup-costs-deduction-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "hsa-self-employed-tax-savings-calculator",
+    "name": "Self-Employed HSA Tax Savings Calculator",
+    "category": "Deductions & Business",
+    "description": "Calculate 2025 HSA contribution limits ($4,300 self / $8,550 family + $1,000 catch-up), immediate tax savings, and projected tax-free investment growth.",
+    "url": "https://1099calc.pages.dev/tools/hsa-self-employed-tax-savings-calculator/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "etsy-image-resizer",
+    "name": "Etsy Image Resizer",
+    "category": "Platform Resizers",
+    "description": "Resize product photos to exact 2025/2026 Etsy listing dimensions (2700×2025 4:3 or 2000×2000 square) 100% locally in your browser with zero uploads.",
+    "url": "https://listingpix-app.pages.dev/tools/etsy-image-resizer/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "shopify-image-resizer",
+    "name": "Shopify Image Resizer",
+    "category": "Platform Resizers",
+    "description": "Resize Shopify product photos to crisp 2048×2048 px squares or 1920×1080 hero banners with optional WebP export. 100% browser-local — zero uploads.",
+    "url": "https://listingpix-app.pages.dev/tools/shopify-image-resizer/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "amazon-image-resizer",
+    "name": "Amazon Main Image Resizer",
+    "category": "Platform Resizers",
+    "description": "Resize Amazon main listing photos to zoom-ready 2000×2000 px or 1600×1600 px on a pure #FFFFFF white background. 100% browser-local — no uploads.",
+    "url": "https://listingpix-app.pages.dev/tools/amazon-image-resizer/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "ebay-image-resizer",
+    "name": "eBay Image Resizer",
+    "category": "Platform Resizers",
+    "description": "Resize eBay product photos to eBay's recommended 1600×1600 px HD square or 1600×1200 4:3 with pure white padding. 100% local in your browser.",
+    "url": "https://listingpix-app.pages.dev/tools/ebay-image-resizer/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "tiktok-shop-image-resizer",
+    "name": "TikTok Shop Image Resizer",
+    "category": "Platform Resizers",
+    "description": "Resize TikTok Shop product cards to 1200×1200 px (1:1) or 1080×1920 px (9:16) under 5 MB. 100% browser-local — zero uploads.",
+    "url": "https://listingpix-app.pages.dev/tools/tiktok-shop-image-resizer/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "walmart-marketplace-image-resizer",
+    "name": "Walmart Seller Image Resizer",
+    "category": "Platform Resizers",
+    "description": "Resize Walmart Marketplace product photos to 2000×2000 px JPG (under 5 MB) with pure white #FFFFFF background. 100% local in your browser.",
+    "url": "https://listingpix-app.pages.dev/tools/walmart-marketplace-image-resizer/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "depop-image-resizer",
+    "name": "Depop Image Resizer",
+    "category": "Platform Resizers",
+    "description": "Resize Depop vintage & streetwear photos to crisp 1280×1280 px squares with zero awkward cropping. 100% browser-local — no uploads.",
+    "url": "https://listingpix-app.pages.dev/tools/depop-image-resizer/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "poshmark-image-resizer",
+    "name": "Poshmark Image Resizer",
+    "category": "Platform Resizers",
+    "description": "Resize Poshmark closet photos to exact 1080×1080 px or 1600×1600 px 1:1 squares without cropping your item. 100% local in your browser.",
+    "url": "https://listingpix-app.pages.dev/tools/poshmark-image-resizer/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "mercari-image-resizer",
+    "name": "Mercari Image Resizer",
+    "category": "Platform Resizers",
+    "description": "Resize Mercari product photos to 1080×1080 px (1:1) JPGs with clean backgrounds for fast mobile browsing. 100% browser-local.",
+    "url": "https://listingpix-app.pages.dev/tools/mercari-image-resizer/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "pinterest-product-pin-resizer",
+    "name": "Pinterest Product Pin Resizer",
+    "category": "Platform Resizers",
+    "description": "Resize e-commerce photos into high-CTR 2:3 Pinterest Product Pins (1000×1500 px) or 9:16 Idea Pins (1080×1920 px). 100% local in your browser.",
+    "url": "https://listingpix-app.pages.dev/tools/pinterest-product-pin-resizer/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "etsy-banner-resizer",
+    "name": "Etsy Shop Banner Resizer",
+    "category": "Platform Resizers",
+    "description": "Resize your brand artwork to exact Etsy Big Banner (3360×840), Mini Banner (1200×300), and Shop Icon (500×500) sizes. 100% browser-local.",
+    "url": "https://listingpix-app.pages.dev/tools/etsy-banner-resizer/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "print-on-demand-size-checker",
+    "name": "Print-on-Demand Size & DPI Tool",
+    "category": "Platform Resizers",
+    "description": "Resize & export 300 DPI PNG print files for Printify and Printful T-shirts (4500×5400), 11oz mugs (2700×1100), posters, and totes. 100% local.",
+    "url": "https://listingpix-app.pages.dev/tools/print-on-demand-size-checker/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "image-compressor-for-etsy",
+    "name": "Etsy Image Compressor",
+    "category": "Compressors",
+    "description": "Compress Etsy product photos under 1 MB (and well below Etsy's 10 MB limit) without losing visible sharpness. 100% local in your browser.",
+    "url": "https://listingpix-app.pages.dev/tools/image-compressor-for-etsy/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "shopify-image-compressor",
+    "name": "Shopify Image Compressor",
+    "category": "Compressors",
+    "description": "Compress Shopify product and hero images to 250–400 KB WebP or JPG for faster store speed and higher conversion rates. 100% browser-local.",
+    "url": "https://listingpix-app.pages.dev/tools/shopify-image-compressor/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "amazon-image-compressor",
+    "name": "Amazon Image Compressor",
+    "category": "Compressors",
+    "description": "Compress large Amazon product photos well under Amazon's 10 MB upload cap while keeping 2000+ px zoom clarity. 100% browser-local.",
+    "url": "https://listingpix-app.pages.dev/tools/amazon-image-compressor/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "ebay-image-compressor",
+    "name": "eBay Image Compressor",
+    "category": "Compressors",
+    "description": "Compress eBay listing photos quickly under eBay's 12 MB limit for faster gallery loading on mobile and desktop. 100% local in your browser.",
+    "url": "https://listingpix-app.pages.dev/tools/ebay-image-compressor/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "compress-image-to-500kb",
+    "name": "Compress Image to 500 KB",
+    "category": "Compressors",
+    "description": "Automatically compress any JPG, PNG, or WebP product photo under 500 KB using smart binary-search quality tuning. 100% browser-local.",
+    "url": "https://listingpix-app.pages.dev/tools/compress-image-to-500kb/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "compress-image-to-1mb",
+    "name": "Compress Image to 1 MB",
+    "category": "Compressors",
+    "description": "Compress high-resolution product photography neatly under 1 MB (1000 KB) while preserving full zoom sharpness. 100% local in your browser.",
+    "url": "https://listingpix-app.pages.dev/tools/compress-image-to-1mb/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "png-to-jpg-for-sellers",
+    "name": "PNG to JPG (White BG)",
+    "category": "Converters & Bulk",
+    "description": "Batch convert transparent PNGs to marketplace-ready JPGs with pure #FFFFFF white background fill (never black!). 100% browser-local.",
+    "url": "https://listingpix-app.pages.dev/tools/png-to-jpg-for-sellers/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "webp-to-jpg-converter",
+    "name": "WebP to JPG Converter",
+    "category": "Converters & Bulk",
+    "description": "Batch convert WebP supplier images into universal JPGs accepted by Etsy, Amazon, eBay, and Poshmark. 100% browser-local — zero uploads.",
+    "url": "https://listingpix-app.pages.dev/tools/webp-to-jpg-converter/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "jpg-to-webp-for-shopify",
+    "name": "JPG/PNG to WebP for Shopify",
+    "category": "Converters & Bulk",
+    "description": "Batch convert JPG and PNG product photos into lightweight WebP files (30%–50% smaller) for faster Shopify & WooCommerce stores. 100% local.",
+    "url": "https://listingpix-app.pages.dev/tools/jpg-to-webp-for-shopify/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "heic-to-jpg-guide-converter",
+    "name": "Phone Photo to Marketplace JPG",
+    "category": "Converters & Bulk",
+    "description": "Batch convert mobile product photos (PNG, WebP, JPG) into clean, EXIF-free marketplace JPGs sized for Etsy, eBay & Poshmark. 100% local.",
+    "url": "https://listingpix-app.pages.dev/tools/heic-to-jpg-guide-converter/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "bulk-image-resizer",
+    "name": "Bulk Multi-Image Resizer",
+    "category": "Converters & Bulk",
+    "description": "Resize and convert up to 20 product photos at once to Etsy 4:3, Amazon 2000×2000, or custom square presets. 100% browser-local — no uploads.",
+    "url": "https://listingpix-app.pages.dev/tools/bulk-image-resizer/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "square-white-padding-maker",
+    "name": "Square 1:1 White Padding Maker",
+    "category": "Converters & Bulk",
+    "description": "Turn any rectangular product photo into a crisp 1:1 square with pure #FFFFFF white padding—zero cropping! Batch up to 20 photos locally.",
+    "url": "https://listingpix-app.pages.dev/tools/square-white-padding-maker/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "amazon-product-image-checker",
+    "name": "Amazon Image Compliance Checker",
+    "category": "Checkers & Utilities",
+    "description": "Instantly audit your Amazon main image for pure #FFFFFF white borders, 1600+ px zoom resolution, aspect ratio, and 10 MB limit. 100% browser-local.",
+    "url": "https://listingpix-app.pages.dev/tools/amazon-product-image-checker/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "etsy-image-compliance-checker",
+    "name": "Etsy Image Compliance Checker",
+    "category": "Checkers & Utilities",
+    "description": "Audit your Etsy listing photos for 2000+ px width, 4:3/1:1 thumbnail framing, under-1-MB mobile speed, and format compliance. 100% local.",
+    "url": "https://listingpix-app.pages.dev/tools/etsy-image-compliance-checker/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "white-background-cleaner",
+    "name": "White Background Cleaner",
+    "category": "Checkers & Utilities",
+    "description": "Turn gray or off-white studio product photo backdrops into pure #FFFFFF white for Amazon, Walmart & eBay listings. 100% browser-local.",
+    "url": "https://listingpix-app.pages.dev/tools/white-background-cleaner/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "product-watermark-tool",
+    "name": "Product Photo Watermark Tool",
+    "category": "Checkers & Utilities",
+    "description": "Add customizable text watermarks (diagonal tiled or corner) to Etsy, Shopify, and digital download preview photos. 100% browser-local.",
+    "url": "https://listingpix-app.pages.dev/tools/product-watermark-tool/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "image-metadata-exif-stripper",
+    "name": "EXIF & GPS Metadata Stripper",
+    "category": "Checkers & Utilities",
+    "description": "Strip hidden home GPS coordinates, camera serial numbers, and timestamps from product photos before uploading to marketplaces. 100% local.",
+    "url": "https://listingpix-app.pages.dev/tools/image-metadata-exif-stripper/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "image-aspect-ratio-calculator",
+    "name": "Aspect Ratio & 300 DPI Calculator",
+    "category": "Checkers & Utilities",
+    "description": "Calculate exact aspect ratios (4:3, 1:1, 2:3, 4:1), lock-ratio pixel dimensions, and 300 DPI print grades for Etsy, Shopify & POD. 100% local.",
+    "url": "https://listingpix-app.pages.dev/tools/image-aspect-ratio-calculator/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "mls-real-estate-photo-resizer",
+    "name": "MLS Real Estate Photo Resizer",
+    "category": "Real Estate & Rentals",
+    "description": "Resize MLS listing photos to exact 2048×1536 (4:3), 3000×2000 (3:2), or 1920×1080 HD JPGs 100% locally in your browser with zero uploads.",
+    "url": "https://listingpix-app.pages.dev/tools/mls-real-estate-photo-resizer/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "zillow-listing-photo-resizer",
+    "name": "Zillow Listing Photo Resizer",
+    "category": "Real Estate & Rentals",
+    "description": "Resize Zillow property photos to crisp 2048×1536 (4:3) or 2048×1365 (3:2) landscape JPGs privately in your browser.",
+    "url": "https://listingpix-app.pages.dev/tools/zillow-listing-photo-resizer/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "airbnb-listing-photo-resizer",
+    "name": "Airbnb Listing Photo Resizer",
+    "category": "Real Estate & Rentals",
+    "description": "Resize Airbnb cover and room photos to Airbnb's recommended 3:2 (2048×1365 px) ratio 100% locally in your browser.",
+    "url": "https://listingpix-app.pages.dev/tools/airbnb-listing-photo-resizer/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "vrbo-listing-photo-resizer",
+    "name": "Vrbo Listing Photo Resizer",
+    "category": "Real Estate & Rentals",
+    "description": "Resize Vrbo listing photos to 4K 16:9 (3840×2160 px) or 2048×1365 (3:2) JPGs locally in your browser with zero uploads.",
+    "url": "https://listingpix-app.pages.dev/tools/vrbo-listing-photo-resizer/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "realtor-com-photo-resizer",
+    "name": "Realtor.com Photo Resizer",
+    "category": "Real Estate & Rentals",
+    "description": "Resize Realtor.com property photos to 2048×1536 (4:3) or 1920×1280 (3:2) JPGs 100% locally in your browser.",
+    "url": "https://listingpix-app.pages.dev/tools/realtor-com-photo-resizer/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "facebook-marketplace-image-resizer",
+    "name": "Facebook Marketplace Resizer",
+    "category": "Platform Resizers",
+    "description": "Resize Facebook Marketplace product photos to 1200×1200 (1:1) or 1080×1350 (4:5) locally in your browser with zero uploads.",
+    "url": "https://listingpix-app.pages.dev/tools/facebook-marketplace-image-resizer/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "vinted-image-resizer",
+    "name": "Vinted Image Resizer",
+    "category": "Platform Resizers",
+    "description": "Resize Vinted clothing and sneaker photos to 1000×1500 (2:3), 1080×1350 (4:5), or 1200×1200 (1:1) locally in your browser.",
+    "url": "https://listingpix-app.pages.dev/tools/vinted-image-resizer/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "grailed-image-resizer",
+    "name": "Grailed Image Resizer",
+    "category": "Platform Resizers",
+    "description": "Resize Grailed menswear and sneaker photos to 1500×1500 (1:1) or 1200×1500 (4:5) locally in your browser.",
+    "url": "https://listingpix-app.pages.dev/tools/grailed-image-resizer/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "stockx-image-resizer",
+    "name": "StockX & Sneaker Photo Resizer",
+    "category": "Platform Resizers",
+    "description": "Resize sneaker and collectible photos to 1600×1140 or 2000×2000 pure white #FFFFFF JPGs locally in your browser.",
+    "url": "https://listingpix-app.pages.dev/tools/stockx-image-resizer/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "woocommerce-product-image-resizer",
+    "name": "WooCommerce Image Resizer",
+    "category": "Platform Resizers",
+    "description": "Resize WooCommerce product photos to 1200×1200 or 800×800 WebP/JPGs for fast WordPress store speed. 100% browser-local.",
+    "url": "https://listingpix-app.pages.dev/tools/woocommerce-product-image-resizer/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "instagram-shop-product-resizer",
+    "name": "Instagram Shop Photo Resizer",
+    "category": "Platform Resizers",
+    "description": "Resize Instagram Shop catalog and feed photos to 1080×1080 (1:1), 1080×1350 (4:5), or 1080×1920 (9:16) locally in your browser.",
+    "url": "https://listingpix-app.pages.dev/tools/instagram-shop-product-resizer/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "batch-photo-sharpen-brighten",
+    "name": "Batch Photo Sharpen & Brighten",
+    "category": "Enhancement & Collages",
+    "description": "Brighten, contrast-boost, and sharpen up to 20 listing photos at once 100% locally in your browser with zero uploads.",
+    "url": "https://listingpix-app.pages.dev/tools/batch-photo-sharpen-brighten/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "real-estate-interior-brightener",
+    "name": "Real Estate Interior Brightener",
+    "category": "Enhancement & Collages",
+    "description": "Brighten dark interior room photos, boost window contrast, and balance warmth for MLS, Zillow, and Airbnb 100% locally.",
+    "url": "https://listingpix-app.pages.dev/tools/real-estate-interior-brightener/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "product-photo-sharpen-tool",
+    "name": "Product Photo Sharpener",
+    "category": "Enhancement & Collages",
+    "description": "Sharpen soft e-commerce product photos, jewelry, and fabric textures locally in your browser with adjustable intensity.",
+    "url": "https://listingpix-app.pages.dev/tools/product-photo-sharpen-tool/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "dark-product-photo-enhancer",
+    "name": "Dark Product Photo Enhancer",
+    "category": "Enhancement & Collages",
+    "description": "Fix underexposed, dark product photos for eBay, Poshmark, and Depop locally in your browser with 1-click exposure boost.",
+    "url": "https://listingpix-app.pages.dev/tools/dark-product-photo-enhancer/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "listing-photo-grid-collage-maker",
+    "name": "Listing Photo 2×2 Grid Maker",
+    "category": "Enhancement & Collages",
+    "description": "Combine 2 to 4 product or property photos into a clean 2×2 grid collage for Etsy, Amazon A+, and Instagram 100% locally.",
+    "url": "https://listingpix-app.pages.dev/tools/listing-photo-grid-collage-maker/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "before-after-listing-photo-maker",
+    "name": "Before & After Photo Maker",
+    "category": "Enhancement & Collages",
+    "description": "Create clean side-by-side Before & After comparison images for renovations, staging, and product demos locally in your browser.",
+    "url": "https://listingpix-app.pages.dev/tools/before-after-listing-photo-maker/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "multi-angle-product-collage",
+    "name": "Multi-Angle Product Collage",
+    "category": "Enhancement & Collages",
+    "description": "Combine front and back or detail product shots side-by-side in 2700×2025 (4:3) or 2000×2000 locally in your browser.",
+    "url": "https://listingpix-app.pages.dev/tools/multi-angle-product-collage/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "4-3-aspect-ratio-photo-padder",
+    "name": "4:3 Aspect Ratio Photo Padder",
+    "category": "Converters & Bulk",
+    "description": "Pad any square or vertical photo to exact 4:3 (2700×2025 px) without cropping edges—ideal for Etsy & MLS. 100% local.",
+    "url": "https://listingpix-app.pages.dev/tools/4-3-aspect-ratio-photo-padder/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "4-5-portrait-listing-padder",
+    "name": "4:5 Portrait Photo Padder",
+    "category": "Converters & Bulk",
+    "description": "Pad or crop product photos to 4:5 (1080×1350 px) for Instagram Shop, Facebook Marketplace, and Vinted locally in your browser.",
+    "url": "https://listingpix-app.pages.dev/tools/4-5-portrait-listing-padder/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "16-9-real-estate-hero-cropper",
+    "name": "16:9 Real Estate Hero Cropper",
+    "category": "Real Estate & Rentals",
+    "description": "Crop listing photos to exact 16:9 (1920×1080 px) widescreen for Vrbo, Zillow, Shopify hero banners, and YouTube thumbnails.",
+    "url": "https://listingpix-app.pages.dev/tools/16-9-real-estate-hero-cropper/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "3-2-airbnb-photo-formatter",
+    "name": "3:2 Airbnb Photo Formatter",
+    "category": "Real Estate & Rentals",
+    "description": "Format property and product photos to exact 3:2 (2048×1365 px) locally in your browser with zero uploads.",
+    "url": "https://listingpix-app.pages.dev/tools/3-2-airbnb-photo-formatter/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "compress-image-to-100kb",
+    "name": "Compress Image to 100KB",
+    "category": "Compressors",
+    "description": "Shrink product thumbnails, blog images, and email graphics under 100 KB locally in your browser using binary-search quality tuning.",
+    "url": "https://listingpix-app.pages.dev/tools/compress-image-to-100kb/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "compress-image-to-200kb",
+    "name": "Compress Image to 200KB",
+    "category": "Compressors",
+    "description": "Compress product photos under 200 KB in JPG or WebP for top Core Web Vitals and fast mobile checkout—100% browser-local.",
+    "url": "https://listingpix-app.pages.dev/tools/compress-image-to-200kb/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "mls-real-estate-photo-compressor",
+    "name": "MLS & Zillow Photo Compressor",
+    "category": "Compressors",
+    "description": "Compress high-res DSLR real estate photos under 2 MB for fast MLS, Zillow, and Realtor.com uploads—100% locally in your browser.",
+    "url": "https://listingpix-app.pages.dev/tools/mls-real-estate-photo-compressor/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "png-to-webp-bulk-converter",
+    "name": "Bulk PNG to WebP Converter",
+    "category": "Converters & Bulk",
+    "description": "Batch convert up to 20 heavy PNG product photos to lightweight WebP locally in your browser for Shopify and WooCommerce.",
+    "url": "https://listingpix-app.pages.dev/tools/png-to-webp-bulk-converter/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "webp-to-png-converter",
+    "name": "WebP to PNG Converter",
+    "category": "Converters & Bulk",
+    "description": "Convert WebP images back to lossless PNG for Print-on-Demand, Etsy digital downloads, and design tools—100% locally.",
+    "url": "https://listingpix-app.pages.dev/tools/webp-to-png-converter/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "real-estate-mls-exif-gps-stripper",
+    "name": "Real Estate & MLS GPS Stripper",
+    "category": "Checkers & Utilities",
+    "description": "Strip hidden home GPS coordinates, camera serials, and timestamps from property photos before MLS or Airbnb upload.",
+    "url": "https://listingpix-app.pages.dev/tools/real-estate-mls-exif-gps-stripper/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "real-estate-listing-watermark-tool",
+    "name": "Real Estate Photo Watermark Tool",
+    "category": "Checkers & Utilities",
+    "description": "Add brokerage logos, agent names, or diagonal copyright watermarks to property photos 100% locally in your browser.",
+    "url": "https://listingpix-app.pages.dev/tools/real-estate-listing-watermark-tool/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "merge-pdf-without-uploading",
+    "name": "Merge PDF Without Uploading",
+    "category": "Organize & Merge",
+    "description": "Combine multiple PDF contracts, invoices, or resumes into one PDF 100% locally in your browser without uploading files to any server.",
+    "url": "https://nouploadpdf.pages.dev/tools/merge-pdf-without-uploading/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "combine-pdf-offline-free",
+    "name": "Combine PDF Offline",
+    "category": "Organize & Merge",
+    "description": "Combine PDF documents offline in your browser with zero cloud uploads, zero file size traps, and instant download.",
+    "url": "https://nouploadpdf.pages.dev/tools/combine-pdf-offline-free/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "split-pdf-no-sign-up",
+    "name": "Split PDF (No Sign-Up)",
+    "category": "Organize & Merge",
+    "description": "Split a multi-page PDF by exact page ranges (e.g., 1, 3-5) 100% locally in your browser with no sign-up and zero uploads.",
+    "url": "https://nouploadpdf.pages.dev/tools/split-pdf-no-sign-up/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "extract-pages-from-pdf",
+    "name": "Extract PDF Pages",
+    "category": "Organize & Merge",
+    "description": "Pull exact pages (1, 4-8) out of any PDF into a new clean document locally in your browser. Zero uploads, zero sign-up.",
+    "url": "https://nouploadpdf.pages.dev/tools/extract-pages-from-pdf/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "delete-pdf-pages-locally",
+    "name": "Delete PDF Pages",
+    "category": "Organize & Merge",
+    "description": "Remove blank, confidential, or unwanted pages from any PDF locally in your browser. Files never leave your computer.",
+    "url": "https://nouploadpdf.pages.dev/tools/delete-pdf-pages-locally/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "rotate-pdf-pages-privately",
+    "name": "Rotate PDF Pages",
+    "category": "Organize & Merge",
+    "description": "Permanently rotate upside-down or sideways scanned PDF pages 90°, 180°, or 270° locally in your browser without uploading.",
+    "url": "https://nouploadpdf.pages.dev/tools/rotate-pdf-pages-privately/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "reorder-pdf-pages-offline",
+    "name": "Reorder PDF Pages",
+    "category": "Organize & Merge",
+    "description": "Rearrange or pick PDF pages in any custom order (e.g., 3, 1, 2, 4-6) 100% locally in your browser without uploading.",
+    "url": "https://nouploadpdf.pages.dev/tools/reorder-pdf-pages-offline/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "compress-pdf-offline",
+    "name": "Compress PDF Offline",
+    "category": "Compress & Convert",
+    "description": "Optimize PDF structure with object streams and strip unused bloat 100% locally in your browser—no file uploads.",
+    "url": "https://nouploadpdf.pages.dev/tools/compress-pdf-offline/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "reduce-pdf-size-no-upload",
+    "name": "Reduce PDF Size Privately",
+    "category": "Compress & Convert",
+    "description": "Clean up and reduce PDF file size privately in your browser using object-stream compression—zero server uploads.",
+    "url": "https://nouploadpdf.pages.dev/tools/reduce-pdf-size-no-upload/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "optimize-pdf-for-email-locally",
+    "name": "Optimize PDF for Email",
+    "category": "Compress & Convert",
+    "description": "Prepare clean, compact PDFs for email and portal uploads 100% locally in your browser with zero cloud storage.",
+    "url": "https://nouploadpdf.pages.dev/tools/optimize-pdf-for-email-locally/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "shrink-pdf-browser-tool",
+    "name": "Shrink PDF in Browser",
+    "category": "Compress & Convert",
+    "description": "Shrink and clean PDF files right in your browser using pure client-side pdf-lib object-stream optimization.",
+    "url": "https://nouploadpdf.pages.dev/tools/shrink-pdf-browser-tool/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "pdf-to-jpg-without-upload",
+    "name": "PDF to JPG (Local)",
+    "category": "Compress & Convert",
+    "description": "Convert every PDF page to crisp JPG images (up to 3x HD scale) 100% locally in your browser using Mozilla PDF.js.",
+    "url": "https://nouploadpdf.pages.dev/tools/pdf-to-jpg-without-upload/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "pdf-to-png-offline",
+    "name": "PDF to PNG (Lossless)",
+    "category": "Compress & Convert",
+    "description": "Convert PDF pages to lossless PNG images up to 3.0x HD resolution locally in your browser with zero uploads.",
+    "url": "https://nouploadpdf.pages.dev/tools/pdf-to-png-offline/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "jpg-to-pdf-private",
+    "name": "JPG to PDF (Private)",
+    "category": "Compress & Convert",
+    "description": "Combine multiple JPG scans, receipts, or ID photos into one multi-page PDF 100% locally in your browser.",
+    "url": "https://nouploadpdf.pages.dev/tools/jpg-to-pdf-private/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "png-to-pdf-no-upload",
+    "name": "PNG to PDF (No Upload)",
+    "category": "Compress & Convert",
+    "description": "Convert one or more PNG screenshots or scans into a multi-page PDF locally in your browser—zero server uploads.",
+    "url": "https://nouploadpdf.pages.dev/tools/png-to-pdf-no-upload/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "scan-to-pdf-browser",
+    "name": "Photo / Scan to PDF",
+    "category": "Compress & Convert",
+    "description": "Bundle phone camera scans and document photos into a clean multi-page PDF 100% locally without cloud apps.",
+    "url": "https://nouploadpdf.pages.dev/tools/scan-to-pdf-browser/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "images-to-pdf-offline",
+    "name": "Batch Images to PDF",
+    "category": "Compress & Convert",
+    "description": "Batch convert multiple JPG and PNG images into a single ordered PDF file 100% locally in your browser.",
+    "url": "https://nouploadpdf.pages.dev/tools/images-to-pdf-offline/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "redact-pdf-locally",
+    "name": "Redact PDF Locally",
+    "category": "Privacy & Stamps",
+    "description": "Permanently black out SSNs, salaries, addresses, and sensitive clauses on any PDF locally in your browser—zero uploads.",
+    "url": "https://nouploadpdf.pages.dev/tools/redact-pdf-locally/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "black-out-pdf-text-offline",
+    "name": "Black Out PDF Offline",
+    "category": "Privacy & Stamps",
+    "description": "Hide private numbers, names, and bank details with permanent black redaction boxes locally in your browser.",
+    "url": "https://nouploadpdf.pages.dev/tools/black-out-pdf-text-offline/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "remove-pdf-metadata",
+    "name": "Remove PDF Metadata",
+    "category": "Privacy & Stamps",
+    "description": "Strip hidden Author, Title, Creator, Producer, and XMP metadata from any PDF 100% locally in your browser.",
+    "url": "https://nouploadpdf.pages.dev/tools/remove-pdf-metadata/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "strip-pdf-author-privately",
+    "name": "Strip PDF Author & Tags",
+    "category": "Privacy & Stamps",
+    "description": "Clean hidden author names, editing history tags, and producer metadata from PDFs locally in your browser.",
+    "url": "https://nouploadpdf.pages.dev/tools/strip-pdf-author-privately/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "add-watermark-to-pdf-offline",
+    "name": "Watermark PDF Offline",
+    "category": "Privacy & Stamps",
+    "description": "Stamp diagonal CONFIDENTIAL, DRAFT, or DO NOT DISTRIBUTE watermarks across all PDF pages 100% locally.",
+    "url": "https://nouploadpdf.pages.dev/tools/add-watermark-to-pdf-offline/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "stamp-confidential-on-pdf",
+    "name": "Stamp CONFIDENTIAL on PDF",
+    "category": "Privacy & Stamps",
+    "description": "Add a clean diagonal CONFIDENTIAL or COPY stamp across every page of your PDF without uploading to any server.",
+    "url": "https://nouploadpdf.pages.dev/tools/stamp-confidential-on-pdf/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "add-page-numbers-to-pdf",
+    "name": "Add Page Numbers to PDF",
+    "category": "Privacy & Stamps",
+    "description": "Automatically stamp clean 'Page X of Y' footers at bottom-center or bottom-right of every PDF page locally.",
+    "url": "https://nouploadpdf.pages.dev/tools/add-page-numbers-to-pdf/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "number-pdf-pages-offline",
+    "name": "Number PDF Pages Offline",
+    "category": "Privacy & Stamps",
+    "description": "Insert sequential page numbers onto any PDF offline in your browser with customizable prefix and alignment.",
+    "url": "https://nouploadpdf.pages.dev/tools/number-pdf-pages-offline/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "inspect-pdf-locally",
+    "name": "Inspect PDF & Word Count",
+    "category": "Privacy & Stamps",
+    "description": "Count words, check page count, and preview PDFs privately in your browser without uploading files to cloud readers.",
+    "url": "https://nouploadpdf.pages.dev/tools/inspect-pdf-locally/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "pdf-word-counter-offline",
+    "name": "PDF Word Counter (Local)",
+    "category": "Privacy & Stamps",
+    "description": "Count exact words and pages inside any PDF document 100% locally in your browser—ideal for essays, briefs, and proposals.",
+    "url": "https://nouploadpdf.pages.dev/tools/pdf-word-counter-offline/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "private-pdf-viewer-reader",
+    "name": "Private PDF Reader",
+    "category": "Privacy & Stamps",
+    "description": "Open, preview, and inspect PDFs locally in your browser with page count and word count—zero server tracking.",
+    "url": "https://nouploadpdf.pages.dev/tools/private-pdf-viewer-reader/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "bates-stamp-pdf-offline",
+    "name": "Bates Stamp PDF Offline",
+    "category": "Privacy & Stamps",
+    "description": "Add sequential Bates numbers (e.g., CASE-0001) to legal discovery PDFs 100% locally in your browser without uploading confidential files.",
+    "url": "https://nouploadpdf.pages.dev/tools/bates-stamp-pdf-offline/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "legal-exhibit-stamp-pdf",
+    "name": "Exhibit Stamp PDF",
+    "category": "Privacy & Stamps",
+    "description": "Stamp boxed Exhibit A, Exhibit 1, or custom legal labels on PDF corners 100% locally in your browser with zero uploads.",
+    "url": "https://nouploadpdf.pages.dev/tools/legal-exhibit-stamp-pdf/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "add-header-footer-to-pdf",
+    "name": "Add Header & Footer to PDF",
+    "category": "Privacy & Stamps",
+    "description": "Insert custom header text, footer notes, and Page X of Y numbering on every PDF page locally in your browser.",
+    "url": "https://nouploadpdf.pages.dev/tools/add-header-footer-to-pdf/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "2-up-pdf-pages-per-sheet",
+    "name": "2-Up PDF (2 Pages Per Sheet)",
+    "category": "Organize & Merge",
+    "description": "Place 2 PDF pages side-by-side on each landscape sheet (2-up layout) 100% locally in your browser to save paper and ink.",
+    "url": "https://nouploadpdf.pages.dev/tools/2-up-pdf-pages-per-sheet/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "4-up-pdf-handout-maker",
+    "name": "4-Up PDF Handout Maker",
+    "category": "Organize & Merge",
+    "description": "Arrange 4 PDF pages in a 2x2 grid per sheet locally in your browser for compact handouts and study guides.",
+    "url": "https://nouploadpdf.pages.dev/tools/4-up-pdf-handout-maker/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "pdf-booklet-maker-offline",
+    "name": "PDF Booklet Maker",
+    "category": "Organize & Merge",
+    "description": "Convert any PDF into a printable saddle-stitch booklet with automatic 4-page padding and duplex page ordering in your browser.",
+    "url": "https://nouploadpdf.pages.dev/tools/pdf-booklet-maker-offline/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "crop-pdf-margins-offline",
+    "name": "Crop PDF Margins",
+    "category": "Organize & Merge",
+    "description": "Crop excess white margins from every PDF page by exact point measurements 100% locally in your browser without uploading.",
+    "url": "https://nouploadpdf.pages.dev/tools/crop-pdf-margins-offline/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "trim-pdf-white-borders",
+    "name": "Trim PDF White Borders",
+    "category": "Organize & Merge",
+    "description": "Remove extra white borders from scanned PDFs and eBooks for cleaner reading on tablets and e-readers—100% local in browser.",
+    "url": "https://nouploadpdf.pages.dev/tools/trim-pdf-white-borders/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "resize-pdf-to-a4-offline",
+    "name": "Resize PDF to A4",
+    "category": "Compress & Convert",
+    "description": "Convert US Letter or mixed-size PDFs to standard international A4 (595×842 pt) 100% locally in your browser.",
+    "url": "https://nouploadpdf.pages.dev/tools/resize-pdf-to-a4-offline/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "resize-pdf-to-us-letter",
+    "name": "Resize PDF to US Letter",
+    "category": "Compress & Convert",
+    "description": "Convert A4 or oversized scanned PDFs to standard US Letter (612×792 pt) 100% locally in your browser with zero uploads.",
+    "url": "https://nouploadpdf.pages.dev/tools/resize-pdf-to-us-letter/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "scale-pdf-page-size-custom",
+    "name": "Scale PDF Page Size",
+    "category": "Compress & Convert",
+    "description": "Resize PDF pages to A4, US Letter, US Legal, A5, or Tabloid (11×17) 100% locally in your browser without uploading.",
+    "url": "https://nouploadpdf.pages.dev/tools/scale-pdf-page-size-custom/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "remove-blank-pages-from-pdf",
+    "name": "Remove Blank Pages From PDF",
+    "category": "Organize & Merge",
+    "description": "Automatically detect and delete empty or blank scanned pages from any PDF 100% locally in your browser.",
+    "url": "https://nouploadpdf.pages.dev/tools/remove-blank-pages-from-pdf/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "reverse-pdf-page-order",
+    "name": "Reverse PDF Page Order",
+    "category": "Organize & Merge",
+    "description": "Flip the page order of any PDF from last-to-first 100% locally in your browser—great for backwards scanner stacks.",
+    "url": "https://nouploadpdf.pages.dev/tools/reverse-pdf-page-order/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "interleave-two-pdfs-offline",
+    "name": "Interleave Two PDFs",
+    "category": "Organize & Merge",
+    "description": "Combine odd-page and even-page PDF scans by alternating pages (A1, B1, A2, B2) 100% locally in your browser.",
+    "url": "https://nouploadpdf.pages.dev/tools/interleave-two-pdfs-offline/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "duplicate-pdf-pages-locally",
+    "name": "Duplicate PDF Pages",
+    "category": "Organize & Merge",
+    "description": "Repeat specific PDF pages or duplicate an entire PDF multiple times 100% locally in your browser.",
+    "url": "https://nouploadpdf.pages.dev/tools/duplicate-pdf-pages-locally/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "insert-blank-page-into-pdf",
+    "name": "Insert Blank Page Into PDF",
+    "category": "Organize & Merge",
+    "description": "Add a matching blank page before page 1 or after any page in your PDF 100% locally in your browser.",
+    "url": "https://nouploadpdf.pages.dev/tools/insert-blank-page-into-pdf/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "flatten-pdf-pages-offline",
+    "name": "Flatten PDF Pages",
+    "category": "Privacy & Stamps",
+    "description": "Flatten interactive forms, annotations, and text layers into a static, uneditable image-based PDF 100% locally in your browser.",
+    "url": "https://nouploadpdf.pages.dev/tools/flatten-pdf-pages-offline/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "convert-pdf-to-grayscale-offline",
+    "name": "Convert PDF to Grayscale",
+    "category": "Compress & Convert",
+    "description": "Convert color PDFs to clean black-and-white grayscale locally in your browser to save color ink and reduce file size.",
+    "url": "https://nouploadpdf.pages.dev/tools/convert-pdf-to-grayscale-offline/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "edit-pdf-metadata-offline",
+    "name": "Edit PDF Metadata",
+    "category": "Privacy & Stamps",
+    "description": "View and edit PDF Title, Author, Subject, and Keywords metadata properties 100% locally in your browser with zero uploads.",
+    "url": "https://nouploadpdf.pages.dev/tools/edit-pdf-metadata-offline/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "extract-text-from-pdf-offline",
+    "name": "Extract Text From PDF",
+    "category": "Compress & Convert",
+    "description": "Extract all readable text from any PDF into plain text or a downloadable .txt file 100% locally in your browser.",
+    "url": "https://nouploadpdf.pages.dev/tools/extract-text-from-pdf-offline/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "pdf-to-webp-offline",
+    "name": "PDF to WebP Offline",
+    "category": "Compress & Convert",
+    "description": "Render PDF pages to lightweight WebP images 100% locally in your browser for faster web publishing and smaller downloads.",
+    "url": "https://nouploadpdf.pages.dev/tools/pdf-to-webp-offline/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "split-pdf-odd-even-pages",
+    "name": "Split Odd / Even PDF Pages",
+    "category": "Organize & Merge",
+    "description": "Extract only odd pages (1, 3, 5) or only even pages (2, 4, 6) from any PDF 100% locally in your browser.",
+    "url": "https://nouploadpdf.pages.dev/tools/split-pdf-odd-even-pages/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "auto-orient-pdf-pages",
+    "name": "Auto-Orient PDF Pages",
+    "category": "Organize & Merge",
+    "description": "Automatically rotate mixed-orientation PDF pages so every page is uniformly Portrait or Landscape—100% local in browser.",
+    "url": "https://nouploadpdf.pages.dev/tools/auto-orient-pdf-pages/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "add-margins-to-pdf-for-notes",
+    "name": "Add Margins to PDF",
+    "category": "Organize & Merge",
+    "description": "Expand PDF page margins on all sides for handwritten notes, hole-punching, or binding 100% locally in your browser.",
+    "url": "https://nouploadpdf.pages.dev/tools/add-margins-to-pdf-for-notes/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "compare-two-pdfs-locally",
+    "name": "Compare Two PDFs Locally",
+    "category": "Privacy & Stamps",
+    "description": "Compare two PDF versions page-by-page in your browser to spot added, removed, or modified pages without uploading confidential drafts.",
+    "url": "https://nouploadpdf.pages.dev/tools/compare-two-pdfs-locally/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "sign-pdf-locally-no-upload",
+    "name": "Sign PDF Locally",
+    "category": "Privacy & Stamps",
+    "description": "Draw your handwritten signature and embed it onto any PDF page 100% locally in your browser without uploading contracts or IDs.",
+    "url": "https://nouploadpdf.pages.dev/tools/sign-pdf-locally-no-upload/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "webp-to-pdf-offline",
+    "name": "WebP to PDF Offline",
+    "category": "Compress & Convert",
+    "description": "Combine one or more WebP, PNG, or JPG images into a single PDF 100% locally in your browser with zero uploads.",
+    "url": "https://nouploadpdf.pages.dev/tools/webp-to-pdf-offline/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "add-confidential-footer-pdf",
+    "name": "Add Confidential Legal Footer",
+    "category": "Privacy & Stamps",
+    "description": "Add a red confidential legal disclaimer line and automatic YYYY-MM-DD date stamp to every PDF page locally in your browser.",
+    "url": "https://nouploadpdf.pages.dev/tools/add-confidential-footer-pdf/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "ai-prompt-privacy-redactor",
+    "name": "AI Prompt Privacy Redactor",
+    "category": "AI Privacy & Redaction",
+    "description": "Strip emails, phone numbers, SSNs, credit cards, IP addresses, and API keys from prompts 100% locally before pasting into ChatGPT or Claude.",
+    "url": "https://safeparse.pages.dev/tools/ai-prompt-privacy-redactor/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "pii-scrubber-for-logs",
+    "name": "PII Scrubber for Server Logs",
+    "category": "AI Privacy & Redaction",
+    "description": "Remove IPv4/IPv6 addresses, user emails, Bearer tokens, and JWTs from server logs and stack traces locally before sharing with AI or teammates.",
+    "url": "https://safeparse.pages.dev/tools/pii-scrubber-for-logs/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "api-key-secret-scanner",
+    "name": "API Key & Secret Scanner",
+    "category": "AI Privacy & Redaction",
+    "description": "Scan code, configs, and prompts locally for OpenAI, AWS, GitHub, Stripe, Slack, JWT, and PEM private keys before committing or sharing.",
+    "url": "https://safeparse.pages.dev/tools/api-key-secret-scanner/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "json-pii-anonymizer",
+    "name": "JSON PII Anonymizer",
+    "category": "AI Privacy & Redaction",
+    "description": "Recursively anonymize sensitive JSON fields like email, phone, ssn, password, token, and ip while preserving valid JSON structure.",
+    "url": "https://safeparse.pages.dev/tools/json-pii-anonymizer/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "csv-data-anonymizer",
+    "name": "CSV Data Anonymizer",
+    "category": "AI Privacy & Redaction",
+    "description": "Mask emails, phones, SSNs, credit cards, and sensitive columns in CSV files 100% locally in your browser.",
+    "url": "https://safeparse.pages.dev/tools/csv-data-anonymizer/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "sql-dump-sanitizer",
+    "name": "SQL Dump Sanitizer",
+    "category": "AI Privacy & Redaction",
+    "description": "Sanitize SQL INSERT dumps by stripping emails, phone numbers, SSNs, and bcrypt/argon2 password hashes locally before sharing.",
+    "url": "https://safeparse.pages.dev/tools/sql-dump-sanitizer/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "email-header-anonymizer",
+    "name": "Email & Header Anonymizer",
+    "category": "AI Privacy & Redaction",
+    "description": "Remove personal email addresses, IPv4/IPv6 hops, Message-IDs, and DKIM signatures from raw email headers locally.",
+    "url": "https://safeparse.pages.dev/tools/email-header-anonymizer/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "credit-card-ssn-redactor",
+    "name": "Credit Card & SSN Redactor",
+    "category": "AI Privacy & Redaction",
+    "description": "Detect and mask Luhn-valid credit card numbers and US Social Security Numbers (SSNs) in any text 100% locally.",
+    "url": "https://safeparse.pages.dev/tools/credit-card-ssn-redactor/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "json-to-csv-converter",
+    "name": "JSON to CSV Converter",
+    "category": "Data & Config Converters",
+    "description": "Convert JSON arrays and nested objects into RFC-4180 compliant CSV files 100% locally in your browser with instant download.",
+    "url": "https://safeparse.pages.dev/tools/json-to-csv-converter/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "csv-to-json-converter",
+    "name": "CSV to JSON Converter",
+    "category": "Data & Config Converters",
+    "description": "Convert CSV files into typed JSON arrays locally in your browser with automatic number/boolean detection and quoted-field support.",
+    "url": "https://safeparse.pages.dev/tools/csv-to-json-converter/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "json-to-yaml-converter",
+    "name": "JSON to YAML Converter",
+    "category": "Data & Config Converters",
+    "description": "Convert JSON configs into clean, indented YAML 1.2 for Kubernetes, Docker Compose, and GitHub Actions 100% locally.",
+    "url": "https://safeparse.pages.dev/tools/json-to-yaml-converter/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "yaml-to-json-converter",
+    "name": "YAML to JSON Converter",
+    "category": "Data & Config Converters",
+    "description": "Parse YAML files (Kubernetes, Docker Compose, OpenAPI) into formatted JSON 100% locally in your browser.",
+    "url": "https://safeparse.pages.dev/tools/yaml-to-json-converter/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "json-to-xml-converter",
+    "name": "JSON to XML Converter",
+    "category": "Data & Config Converters",
+    "description": "Convert JSON objects and arrays into indented, XML-escaped XML documents locally in your browser.",
+    "url": "https://safeparse.pages.dev/tools/json-to-xml-converter/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "xml-to-json-converter",
+    "name": "XML to JSON Converter",
+    "category": "Data & Config Converters",
+    "description": "Convert XML feeds, SOAP responses, and SVG/config files into structured JSON objects locally in your browser.",
+    "url": "https://safeparse.pages.dev/tools/xml-to-json-converter/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "csv-to-markdown-table",
+    "name": "CSV to Markdown Table",
+    "category": "Data & Config Converters",
+    "description": "Convert CSV data into cleanly padded GitHub-Flavored Markdown tables for READMEs, PRs, and documentation locally.",
+    "url": "https://safeparse.pages.dev/tools/csv-to-markdown-table/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "markdown-table-to-csv",
+    "name": "Markdown Table to CSV",
+    "category": "Data & Config Converters",
+    "description": "Extract GitHub-Flavored Markdown tables back into clean RFC-4180 CSV files locally in your browser.",
+    "url": "https://safeparse.pages.dev/tools/markdown-table-to-csv/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "csv-to-sql-insert",
+    "name": "CSV to SQL INSERT Generator",
+    "category": "Data & Config Converters",
+    "description": "Convert CSV rows into dialect-aware SQL INSERT statements for PostgreSQL, MySQL, and SQLite 100% locally.",
+    "url": "https://safeparse.pages.dev/tools/csv-to-sql-insert/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "tsv-to-csv-converter",
+    "name": "TSV to CSV Converter",
+    "category": "Data & Config Converters",
+    "description": "Convert tab-separated values (TSV) copied from Excel or Google Sheets into properly quoted CSV locally.",
+    "url": "https://safeparse.pages.dev/tools/tsv-to-csv-converter/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "csv-to-tsv-converter",
+    "name": "CSV to TSV Converter",
+    "category": "Data & Config Converters",
+    "description": "Convert comma-separated CSV files into tab-separated TSV format for easy pasting into Excel and Google Sheets.",
+    "url": "https://safeparse.pages.dev/tools/csv-to-tsv-converter/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "env-to-json-converter",
+    "name": "ENV to JSON Converter",
+    "category": "Data & Config Converters",
+    "description": "Convert .env files into JSON objects locally in your browser, with optional one-click secret redaction for AI debugging.",
+    "url": "https://safeparse.pages.dev/tools/env-to-json-converter/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "json-to-typescript-interface",
+    "name": "JSON to TypeScript Interface",
+    "category": "Code, Subtitles & Web Formats",
+    "description": "Generate clean TypeScript interfaces and nested types from any JSON payload 100% locally in your browser.",
+    "url": "https://safeparse.pages.dev/tools/json-to-typescript-interface/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "json-formatter-validator",
+    "name": "JSON Formatter & Validator",
+    "category": "Code, Subtitles & Web Formats",
+    "description": "Format, validate, and sort keys in JSON payloads 100% locally in your browser with instant syntax error messages.",
+    "url": "https://safeparse.pages.dev/tools/json-formatter-validator/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "json-minifier",
+    "name": "JSON Minifier & Compactor",
+    "category": "Code, Subtitles & Web Formats",
+    "description": "Minify JSON by stripping all unnecessary whitespace and newlines locally in your browser.",
+    "url": "https://safeparse.pages.dev/tools/json-minifier/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "json-diff-checker",
+    "name": "JSON Diff Checker",
+    "category": "Code, Subtitles & Web Formats",
+    "description": "Compare two JSON objects semantically (ignoring key order) and list every added, removed, and changed path locally.",
+    "url": "https://safeparse.pages.dev/tools/json-diff-checker/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "srt-to-vtt-converter",
+    "name": "SRT to VTT Subtitle Converter",
+    "category": "Code, Subtitles & Web Formats",
+    "description": "Convert .srt subtitle files into HTML5-ready .vtt (WebVTT) captions locally in your browser.",
+    "url": "https://safeparse.pages.dev/tools/srt-to-vtt-converter/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "vtt-to-srt-converter",
+    "name": "VTT to SRT Subtitle Converter",
+    "category": "Code, Subtitles & Web Formats",
+    "description": "Convert WebVTT (.vtt) caption files back into numbered SubRip (.srt) subtitles 100% locally.",
+    "url": "https://safeparse.pages.dev/tools/vtt-to-srt-converter/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "html-entity-encoder-decoder",
+    "name": "HTML Entity Encoder & Decoder",
+    "category": "Code, Subtitles & Web Formats",
+    "description": "Encode and decode HTML entities (&lt;, &gt;, &amp;, &quot;, numeric &#xx;) 100% locally in your browser.",
+    "url": "https://safeparse.pages.dev/tools/html-entity-encoder-decoder/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "url-encoder-decoder",
+    "name": "URL Encoder & Decoder",
+    "category": "Code, Subtitles & Web Formats",
+    "description": "Encode/decode URLs and query parameters with encodeURIComponent, and parse query strings into JSON locally.",
+    "url": "https://safeparse.pages.dev/tools/url-encoder-decoder/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "sql-formatter-beautifier",
+    "name": "SQL Formatter & Beautifier",
+    "category": "Code, Subtitles & Web Formats",
+    "description": "Format messy one-line SQL queries with clean clause breaks and uppercase keywords 100% locally in your browser.",
+    "url": "https://safeparse.pages.dev/tools/sql-formatter-beautifier/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "xml-formatter-minifier",
+    "name": "XML Formatter & Minifier",
+    "category": "Code, Subtitles & Web Formats",
+    "description": "Pretty-print, indent, or minify XML and SVG documents 100% locally in your browser.",
+    "url": "https://safeparse.pages.dev/tools/xml-formatter-minifier/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "jwt-local-decoder",
+    "name": "JWT Local Decoder",
+    "category": "Crypto, JWT, Regex & Dev Utilities",
+    "description": "Decode JWT headers, payloads, and exp/iat expiration timestamps 100% locally without sending auth tokens to any server.",
+    "url": "https://safeparse.pages.dev/tools/jwt-local-decoder/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "base64-encode-decode",
+    "name": "Base64 & Base64URL Encoder/Decoder",
+    "category": "Crypto, JWT, Regex & Dev Utilities",
+    "description": "Encode and decode UTF-8 text using standard Base64 or URL-safe Base64URL 100% locally in your browser.",
+    "url": "https://safeparse.pages.dev/tools/base64-encode-decode/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "sha256-sha512-hash-generator",
+    "name": "SHA-256 / SHA-512 Hash Generator",
+    "category": "Crypto, JWT, Regex & Dev Utilities",
+    "description": "Compute SHA-1, SHA-256, SHA-384, and SHA-512 cryptographic hashes using the native browser WebCrypto API.",
+    "url": "https://safeparse.pages.dev/tools/sha256-sha512-hash-generator/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "uuid-v4-batch-generator",
+    "name": "UUID v4 Batch Generator",
+    "category": "Crypto, JWT, Regex & Dev Utilities",
+    "description": "Generate 1 to 500 cryptographically random UUID v4 identifiers locally using crypto.randomUUID().",
+    "url": "https://safeparse.pages.dev/tools/uuid-v4-batch-generator/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "regex-tester-explainer",
+    "name": "Regex Tester & Match Inspector",
+    "category": "Crypto, JWT, Regex & Dev Utilities",
+    "description": "Test JavaScript regular expressions with flags (g, i, m, s, u), capture group inspection, and live match counts locally.",
+    "url": "https://safeparse.pages.dev/tools/regex-tester-explainer/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "cron-expression-explainer",
+    "name": "Cron Expression Explainer",
+    "category": "Crypto, JWT, Regex & Dev Utilities",
+    "description": "Translate 5-field cron expressions into plain English and preview the next 10 UTC run timestamps locally.",
+    "url": "https://safeparse.pages.dev/tools/cron-expression-explainer/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "unix-timestamp-converter",
+    "name": "Unix Timestamp & ISO Date Converter",
+    "category": "Crypto, JWT, Regex & Dev Utilities",
+    "description": "Convert Unix epoch seconds or milliseconds to ISO-8601 UTC and human-readable dates locally.",
+    "url": "https://safeparse.pages.dev/tools/unix-timestamp-converter/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "text-diff-checker",
+    "name": "Text & Code Diff Checker",
+    "category": "Crypto, JWT, Regex & Dev Utilities",
+    "description": "Compare two text blocks, config files, or AI prompt versions line-by-line 100% locally in your browser.",
+    "url": "https://safeparse.pages.dev/tools/text-diff-checker/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "mortgage-payment-calculator",
+    "name": "Mortgage Payment Calculator",
+    "category": "Mortgage & Home",
+    "description": "Calculate your monthly US mortgage payment including principal, interest, property taxes, homeowners insurance, PMI, and HOA fees. 100% browser-local.",
+    "url": "https://loanpayoff.pages.dev/tools/mortgage-payment-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "extra-mortgage-payment-calculator",
+    "name": "Extra Mortgage Payment Calculator",
+    "category": "Mortgage & Home",
+    "description": "See how much interest and how many years you can shave off your mortgage by adding extra monthly or annual principal payments.",
+    "url": "https://loanpayoff.pages.dev/tools/extra-mortgage-payment-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "15-vs-30-year-mortgage-calculator",
+    "name": "15 vs 30 Year Mortgage Calculator",
+    "category": "Mortgage & Home",
+    "description": "Compare 15-year vs 30-year fixed mortgage monthly payments, total lifetime interest, and total cost side by side.",
+    "url": "https://loanpayoff.pages.dev/tools/15-vs-30-year-mortgage-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "refinance-break-even-calculator",
+    "name": "Refinance Break-Even Calculator",
+    "category": "Mortgage & Home",
+    "description": "Calculate your exact mortgage refinance break-even month, monthly payment reduction, and net lifetime savings after closing costs.",
+    "url": "https://loanpayoff.pages.dev/tools/refinance-break-even-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "biweekly-mortgage-calculator",
+    "name": "Biweekly Mortgage Calculator",
+    "category": "Mortgage & Home",
+    "description": "Calculate how switching from monthly to biweekly half-payments cuts years off your mortgage and saves thousands in interest.",
+    "url": "https://loanpayoff.pages.dev/tools/biweekly-mortgage-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "heloc-payment-calculator",
+    "name": "HELOC Payment Calculator",
+    "category": "Mortgage & Home",
+    "description": "Estimate your monthly HELOC interest-only draw period payment and amortized P&I repayment period payment.",
+    "url": "https://loanpayoff.pages.dev/tools/heloc-payment-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "home-equity-loan-calculator",
+    "name": "Home Equity Loan Calculator",
+    "category": "Mortgage & Home",
+    "description": "Calculate fixed monthly payments, total interest, and Combined Loan-to-Value (CLTV) for a home equity loan (second mortgage).",
+    "url": "https://loanpayoff.pages.dev/tools/home-equity-loan-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "rent-vs-buy-calculator",
+    "name": "Rent vs Buy Calculator",
+    "category": "Mortgage & Home",
+    "description": "Compare the net financial cost of renting vs buying a home over your planned stay, factoring in mortgage PITI, appreciation, and selling costs.",
+    "url": "https://loanpayoff.pages.dev/tools/rent-vs-buy-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "mortgage-points-calculator",
+    "name": "Mortgage Points Calculator",
+    "category": "Mortgage & Home",
+    "description": "Calculate whether buying mortgage discount points lowers your monthly payment enough to break even before you sell or refinance.",
+    "url": "https://loanpayoff.pages.dev/tools/mortgage-points-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "arm-vs-fixed-mortgage-calculator",
+    "name": "ARM vs Fixed Mortgage Calculator",
+    "category": "Mortgage & Home",
+    "description": "Compare an adjustable-rate mortgage (ARM) against a 30-year fixed mortgage across both the initial teaser period and post-adjustment years.",
+    "url": "https://loanpayoff.pages.dev/tools/arm-vs-fixed-mortgage-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "credit-card-payoff-calculator",
+    "name": "Credit Card Payoff Calculator",
+    "category": "Debt & Credit Cards",
+    "description": "Calculate how many months and how much total interest it will take to pay off your credit card balance with a fixed monthly payment.",
+    "url": "https://loanpayoff.pages.dev/tools/credit-card-payoff-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "debt-snowball-vs-avalanche-calculator",
+    "name": "Debt Snowball vs Avalanche Calculator",
+    "category": "Debt & Credit Cards",
+    "description": "Compare the Debt Snowball (lowest balance first) vs Debt Avalanche (highest APR first) across multiple debts to see which saves more interest.",
+    "url": "https://loanpayoff.pages.dev/tools/debt-snowball-vs-avalanche-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "debt-consolidation-calculator",
+    "name": "Debt Consolidation Calculator",
+    "category": "Debt & Credit Cards",
+    "description": "See if consolidating high-interest credit cards into a single personal loan saves money after accounting for origination fees.",
+    "url": "https://loanpayoff.pages.dev/tools/debt-consolidation-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "personal-loan-calculator",
+    "name": "Personal Loan Calculator",
+    "category": "Debt & Credit Cards",
+    "description": "Calculate monthly payments, total interest, and net cash proceeds after origination fees for a fixed-rate US personal loan.",
+    "url": "https://loanpayoff.pages.dev/tools/personal-loan-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "credit-card-minimum-payment-calculator",
+    "name": "Credit Card Minimum Payment Calculator",
+    "category": "Debt & Credit Cards",
+    "description": "See how many decades and how much interest paying only the credit card minimum costs—and how much a 36-month fixed plan saves.",
+    "url": "https://loanpayoff.pages.dev/tools/credit-card-minimum-payment-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "balance-transfer-calculator",
+    "name": "0% APR Balance Transfer Calculator",
+    "category": "Debt & Credit Cards",
+    "description": "Calculate your net savings from a 0% intro APR balance transfer card after the 3%–5% transfer fee and see your monthly payoff target.",
+    "url": "https://loanpayoff.pages.dev/tools/balance-transfer-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "payday-loan-apr-calculator",
+    "name": "Payday Loan APR Calculator",
+    "category": "Debt & Credit Cards",
+    "description": "Convert flat payday loan or cash advance fees into their true annualized APR and see the cost of rolling over short-term loans.",
+    "url": "https://loanpayoff.pages.dev/tools/payday-loan-apr-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "debt-to-income-calculator",
+    "name": "Debt-to-Income (DTI) Calculator",
+    "category": "Debt & Credit Cards",
+    "description": "Calculate your Front-End and Back-End Debt-to-Income (DTI) ratio and see your maximum housing budget under the 36% lender guideline.",
+    "url": "https://loanpayoff.pages.dev/tools/debt-to-income-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "auto-loan-calculator",
+    "name": "Auto Loan Calculator",
+    "category": "Auto & Student Loans",
+    "description": "Calculate your monthly car payment, sales tax, net loan principal, and total interest for new or used auto financing.",
+    "url": "https://loanpayoff.pages.dev/tools/auto-loan-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "auto-lease-vs-buy-calculator",
+    "name": "Auto Lease vs Buy Calculator",
+    "category": "Auto & Student Loans",
+    "description": "Compare the true net cost of leasing a car vs buying with an auto loan after accounting for estimated resale value.",
+    "url": "https://loanpayoff.pages.dev/tools/auto-lease-vs-buy-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "early-auto-loan-payoff-calculator",
+    "name": "Early Auto Loan Payoff Calculator",
+    "category": "Auto & Student Loans",
+    "description": "See how adding extra monthly principal to your car loan shortens your payoff timeline and saves interest.",
+    "url": "https://loanpayoff.pages.dev/tools/early-auto-loan-payoff-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "student-loan-payoff-calculator",
+    "name": "Student Loan Payoff Calculator",
+    "category": "Auto & Student Loans",
+    "description": "Calculate your student loan payoff date and see how extra monthly payments reduce total interest and years in repayment.",
+    "url": "https://loanpayoff.pages.dev/tools/student-loan-payoff-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "student-loan-refinance-calculator",
+    "name": "Student Loan Refinance Calculator",
+    "category": "Auto & Student Loans",
+    "description": "Compare your current student loan rate against a lower refinance APR to calculate monthly savings and lifetime interest reduction.",
+    "url": "https://loanpayoff.pages.dev/tools/student-loan-refinance-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "student-loan-standard-vs-extended-calculator",
+    "name": "Student Loan Standard vs Extended Calculator",
+    "category": "Auto & Student Loans",
+    "description": "Compare 10-year Standard vs 25-year Extended student loan repayment plans—see monthly cashflow relief vs extra interest cost.",
+    "url": "https://loanpayoff.pages.dev/tools/student-loan-standard-vs-extended-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "compound-interest-calculator",
+    "name": "Compound Interest Calculator",
+    "category": "Retirement & Wealth",
+    "description": "Calculate how your money grows with compound interest, regular monthly contributions, and daily, monthly, quarterly, or annual compounding.",
+    "url": "https://loanpayoff.pages.dev/tools/compound-interest-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "401k-growth-calculator",
+    "name": "401(k) Growth Calculator",
+    "category": "Retirement & Wealth",
+    "description": "Project your 401(k) retirement balance including salary percentage contributions, free employer match, and compound investment growth.",
+    "url": "https://loanpayoff.pages.dev/tools/401k-growth-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "roth-ira-growth-calculator",
+    "name": "Roth IRA Growth Calculator",
+    "category": "Retirement & Wealth",
+    "description": "Calculate how your Roth IRA grows tax-free over time and estimate your tax-free 4% rule annual retirement income.",
+    "url": "https://loanpayoff.pages.dev/tools/roth-ira-growth-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "traditional-vs-roth-ira-calculator",
+    "name": "Traditional vs Roth IRA Calculator",
+    "category": "Retirement & Wealth",
+    "description": "Compare Traditional vs Roth IRA after-tax retirement balances based on your current marginal tax bracket vs expected retirement tax rate.",
+    "url": "https://loanpayoff.pages.dev/tools/traditional-vs-roth-ira-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "savings-goal-calculator",
+    "name": "Savings Goal Calculator",
+    "category": "Retirement & Wealth",
+    "description": "Calculate the exact monthly deposit required to reach any savings goal—house down payment, wedding, or car—given your APY and timeline.",
+    "url": "https://loanpayoff.pages.dev/tools/savings-goal-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "high-yield-savings-calculator",
+    "name": "High-Yield Savings (HYSA) Calculator",
+    "category": "Retirement & Wealth",
+    "description": "Calculate your High-Yield Savings Account growth and see how much extra interest you earn compared to a 0.05% traditional bank.",
+    "url": "https://loanpayoff.pages.dev/tools/high-yield-savings-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "cd-ladder-calculator",
+    "name": "CD Interest Calculator",
+    "category": "Retirement & Wealth",
+    "description": "Calculate Certificate of Deposit (CD) maturity value, total interest earned, and average monthly yield for any term.",
+    "url": "https://loanpayoff.pages.dev/tools/cd-ladder-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "fire-retirement-calculator",
+    "name": "FIRE Retirement Calculator",
+    "category": "Retirement & Wealth",
+    "description": "Calculate your exact FIRE target number using the 4% rule and see how many years until your portfolio reaches financial independence.",
+    "url": "https://loanpayoff.pages.dev/tools/fire-retirement-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "emergency-fund-calculator",
+    "name": "Emergency Fund Calculator",
+    "category": "Income & Rate Math",
+    "description": "Calculate your ideal 3 to 6-month emergency fund target, remaining savings gap, and months needed to reach full security.",
+    "url": "https://loanpayoff.pages.dev/tools/emergency-fund-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "hourly-to-salary-calculator",
+    "name": "Hourly to Salary Calculator",
+    "category": "Income & Rate Math",
+    "description": "Convert any hourly wage into annual salary, monthly gross, biweekly paycheck, and weekly pay based on your hours and paid weeks.",
+    "url": "https://loanpayoff.pages.dev/tools/hourly-to-salary-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "salary-to-hourly-calculator",
+    "name": "Salary to Hourly Calculator",
+    "category": "Income & Rate Math",
+    "description": "Convert any annual gross salary into your true hourly rate, daily rate, weekly, biweekly, and monthly gross pay.",
+    "url": "https://loanpayoff.pages.dev/tools/salary-to-hourly-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "apr-to-apy-calculator",
+    "name": "APR to APY Converter Calculator",
+    "category": "Income & Rate Math",
+    "description": "Convert nominal APR to effective APY across daily, monthly, quarterly, or semi-annual compounding and see the 1-year interest difference.",
+    "url": "https://loanpayoff.pages.dev/tools/apr-to-apy-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "inflation-purchasing-power-calculator",
+    "name": "Inflation Purchasing Power Calculator",
+    "category": "Income & Rate Math",
+    "description": "Calculate how annual inflation erodes the purchasing power of cash over time and how many future dollars you will need to match today's value.",
+    "url": "https://loanpayoff.pages.dev/tools/inflation-purchasing-power-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "50-30-20-budget-calculator",
+    "name": "50/30/20 Budget Calculator",
+    "category": "Income & Rate Math",
+    "description": "Split your monthly after-tax take-home pay into 50% Needs, 30% Wants, and 20% Savings & Extra Debt Payoff.",
+    "url": "https://loanpayoff.pages.dev/tools/50-30-20-budget-calculator/"
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "name": "zero-upload-tools-mcp",
+  "version": "1.0.0",
+  "description": "Local MCP server & AI-discoverable directory for 284+ zero-upload, 100% browser-local web utilities (PDF, privacy redaction, data conversion, 1099 tax, loan & mortgage calculators, listing photo tools).",
+  "type": "module",
+  "main": "src/server.mjs",
+  "bin": {
+    "zero-upload-tools-mcp": "src/server.mjs"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test tests/server.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "llms-txt",
+    "privacy",
+    "zero-upload",
+    "pdf-tools",
+    "bates-stamp",
+    "pii-redaction",
+    "1099-calculator",
+    "mortgage-calculator"
+  ],
+  "license": "MIT"
+}
