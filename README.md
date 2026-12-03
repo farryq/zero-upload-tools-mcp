@@ -37,6 +37,12 @@ A lightweight, zero-dependency **Model Context Protocol (MCP)** server and open 
 2. `build_loan_calculator_url(slug, amount, rate, years, extra)` — Generates pre-filled `loanpayoff.pages.dev` links.
 3. `redact_sensitive_text(text)` — Redacts emails, phones, SSNs, IPs, and API keys locally and links to the interactive SafeParse UI.
 
+## Glama MCP Listing
+
+[![zero-upload-tools MCP server](https://glama.ai/mcp/servers/farryq/zero-upload-tools-mcp/badge)](https://glama.ai/mcp/servers/farryq/zero-upload-tools-mcp)
+
+You can browse all 3 tools, inspect the quality score, and test the server online using [MCP Inspector](https://glama.ai/mcp/inspector) on the [Glama MCP Server listing](https://glama.ai/mcp/servers/farryq/zero-upload-tools-mcp).
+
 ## License
 
 MIT
