@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Zero-Upload Browser Tools Hub — 467 Free Client-Side Utilities &amp; MCP</title>
+  <meta name="description" content="Search 467+ free, 100% browser-local web tools across 6 privacy-first suites: PDF, AI privacy redaction, 1099 tax, mortgage/debt calculators, listing photos, and B2B invoices/contracts." />
+  <link rel="canonical" href="https://farryq.github.io/zero-upload-tools-mcp/" />
+  <style>
+    :root { --bg:#0b1120; --card:#111827; --border:#1f2937; --text:#f3f4f6; --muted:#9ca3af; --accent:#38bdf8; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--text); line-height:1.55; }
+    main { max-width:1120px; margin:0 auto; padding:2.5rem 1.25rem 4rem; }
+    h1 { font-size:clamp(1.8rem,4vw,2.6rem); margin:0 0 .5rem; }
+    .lead { color:var(--muted); max-width:740px; margin:0 0 1.75rem; font-size:1.05rem; }
+    .suites { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:1rem; margin-bottom:2rem; }
+    .card { display:block; background:var(--card); border:1px solid var(--border); border-radius:12px; padding:1.1rem 1.2rem; text-decoration:none; color:inherit; transition:border-color .15s; }
+    .card:hover { border-color:var(--accent); }
+    .card h3 { margin:0 0 .35rem; font-size:1.05rem; display:flex; justify-content:space-between; align-items:center; }
+    .card h3 span { font-size:.78rem; color:var(--accent); background:rgba(56,189,248,.12); padding:.15rem .5rem; border-radius:999px; }
+    .card p { margin:0 0 .5rem; color:var(--muted); font-size:.9rem; }
+    .links { font-size:.85rem; color:var(--accent); font-weight:600; }
+    .controls { display:flex; flex-wrap:wrap; gap:.75rem; margin-bottom:1.25rem; align-items:center; }
+    input[type="search"] { flex:1; min-width:240px; padding:.75rem 1rem; border-radius:10px; border:1px solid var(--border); background:#0f172a; color:var(--text); font-size:1rem; }
+    .chips { display:flex; flex-wrap:wrap; gap:.45rem; }
+    .chip { background:#111827; border:1px solid var(--border); color:var(--muted); padding:.4rem .75rem; border-radius:999px; cursor:pointer; font-size:.85rem; }
+    .chip.active { background:var(--accent); color:#0b1120; border-color:var(--accent); font-weight:600; }
+    .results { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:.85rem; }
+    .tool { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:.9rem 1rem; text-decoration:none; color:inherit; display:block; }
+    .tool:hover { border-color:var(--accent); }
+    .tool-top { display:flex; justify-content:space-between; gap:.5rem; font-size:.78rem; color:var(--accent); margin-bottom:.25rem; }
+    .tool h4 { margin:0 0 .3rem; font-size:.98rem; }
+    .tool p { margin:0; color:var(--muted); font-size:.84rem; }
+    .meta { color:var(--muted); font-size:.88rem; margin-bottom:.75rem; }
+    footer { margin-top:3rem; padding-top:1.25rem; border-top:1px solid var(--border); color:var(--muted); font-size:.88rem; }
+    footer a { color:var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Zero-Upload Browser Tools Hub</h1>
+    <p class="lead"><strong>467 free, 100% browser-local utilities</strong> across 6 privacy-first suites. Zero server uploads, zero signups, deterministic math, plus an open-source <a href="https://github.com/farryq/zero-upload-tools-mcp" style="color:var(--accent)">MCP server</a> and <code>/llms.txt</code> endpoints for AI assistants.</p>
+    <section class="suites"><a class="card" href="https://1099calc.pages.dev/" target="_blank" rel="noopener"><h3>1099Calc <span>117 tools</span></h3><p>US 1099 & 50-state tax calculators</p><div class="links">Open suite →</div></a>
+<a class="card" href="https://listingpix-app.pages.dev/" target="_blank" rel="noopener"><h3>ListingPix <span>89 tools</span></h3><p>E-commerce & real estate photo tools</p><div class="links">Open suite →</div></a>
+<a class="card" href="https://nouploadpdf.pages.dev/" target="_blank" rel="noopener"><h3>NoUploadPDF <span>82 tools</span></h3><p>Zero-upload PDF utilities</p><div class="links">Open suite →</div></a>
+<a class="card" href="https://safeparse.pages.dev/" target="_blank" rel="noopener"><h3>SafeParse <span>71 tools</span></h3><p>AI prompt privacy redactor & data converters</p><div class="links">Open suite →</div></a>
+<a class="card" href="https://loanpayoff.pages.dev/" target="_blank" rel="noopener"><h3>LoanPayoffCalc <span>68 tools</span></h3><p>Mortgage, debt & retirement calculators</p><div class="links">Open suite →</div></a>
+<a class="card" href="https://localbizdocs.pages.dev/" target="_blank" rel="noopener"><h3>LocalBizDocs <span>40 tools</span></h3><p>B2B invoices, contracts & compliance docs</p><div class="links">Open suite →</div></a></section>
+    <section>
+      <div class="controls">
+        <input id="q" type="search" placeholder="Search all 467 tools (e.g. bates stamp, 1099, mortgage, invoice, nda, exif, jwt)..." />
+      </div>
+      <div class="chips" id="chips"></div>
+      <div class="meta" id="meta">Loading 467 tools...</div>
+      <div class="results" id="results"></div>
+    </section>
+    <footer>
+      Open-source MCP &amp; directory: <a href="https://github.com/farryq/zero-upload-tools-mcp">github.com/farryq/zero-upload-tools-mcp</a> · Glama MCP Registry: <a href="https://glama.ai/mcp/servers/farryq/zero-upload-tools-mcp">glama.ai/mcp/servers/farryq/zero-upload-tools-mcp</a>
+    </footer>
+  </main>
+  <script>
+    const state = { tools: [], suite: 'All', q: '' };
+    const chipsEl = document.getElementById('chips');
+    const resultsEl = document.getElementById('results');
+    const metaEl = document.getElementById('meta');
+    const qEl = document.getElementById('q');
+
+    function render() {
+      const q = state.q.trim().toLowerCase();
+      const filtered = state.tools.filter(t => {
+        if (state.suite !== 'All' && t.site !== state.suite) return false;
+        if (!q) return true;
+        return (t.name + ' ' + t.slug + ' ' + t.category + ' ' + t.description + ' ' + t.site).toLowerCase().includes(q);
+      });
+      metaEl.textContent = `Showing ${Math.min(filtered.length, 60)} of ${filtered.length} matching tools (total ${state.tools.length})`;
+      resultsEl.innerHTML = filtered.slice(0, 60).map(t => `
+        <a class="tool" href="${t.url}" target="_blank" rel="noopener">
+          <div class="tool-top"><span>${t.site}</span><span>${t.category}</span></div>
+          <h4>${t.name}</h4>
+          <p>${t.description.slice(0, 130)}${t.description.length > 130 ? '…' : ''}</p>
+        </a>
+      `).join('');
+    }
+
+    fetch('./tools-index.json').then(r => r.json()).then(data => {
+      state.tools = data;
+      const suites = ['All', ...new Set(data.map(t => t.site))];
+      chipsEl.innerHTML = suites.map(s => `<button class="chip ${s === 'All' ? 'active' : ''}" data-s="${s}">${s}</button>`).join('');
+      chipsEl.addEventListener('click', e => {
+        const btn = e.target.closest('button[data-s]');
+        if (!btn) return;
+        state.suite = btn.dataset.s;
+        chipsEl.querySelectorAll('.chip').forEach(b => b.classList.toggle('active', b === btn));
+        render();
+      });
+      qEl.addEventListener('input', () => { state.q = qEl.value; render(); });
+      render();
+    });
+  </script>
+</body>
+</html>

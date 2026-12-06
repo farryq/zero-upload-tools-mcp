@@ -8,10 +8,10 @@ import { buildLoanCalculatorUrl, findLocalTools, handleRequest, redactSensitiveT
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const index = JSON.parse(fs.readFileSync(path.resolve(__dirname, '../data/tools-index.json'), 'utf8'));
 
-test('tools-index covers all 5 sites and 427 tools', () => {
-  assert.equal(index.length, 427);
+test('tools-index covers all 6 sites and 467 tools', () => {
+  assert.equal(index.length, 467);
   const sites = new Set(index.map((t) => t.site));
-  assert.deepEqual([...sites].sort(), ['1099Calc', 'ListingPix', 'LoanPayoffCalc', 'NoUploadPDF', 'SafeParse']);
+  assert.deepEqual([...sites].sort(), ['1099Calc', 'ListingPix', 'LoanPayoffCalc', 'LocalBizDocs', 'NoUploadPDF', 'SafeParse']);
 });
 
 test('findLocalTools matches Bates stamp and California 1099', () => {

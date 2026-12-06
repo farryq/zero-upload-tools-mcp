@@ -3841,5 +3841,365 @@
     "category": "Income & Rate Math",
     "description": "Calculate the true 10, 20, and 30-year compounded opportunity cost of a daily $5–$15 habit if invested instead.",
     "url": "https://loanpayoff.pages.dev/tools/daily-habit-compound-cost-calculator/"
+  },
+  {
+    "site": "LocalBizDocs",
+    "origin": "https://localbizdocs.pages.dev",
+    "slug": "freelance-invoice-generator",
+    "name": "Freelance Invoice Generator",
+    "category": "Invoices & Receipts",
+    "description": "Create a clean, print-ready freelance invoice in seconds. 100% browser-local with automatic subtotals, discounts, tax, and PDF export—zero sign-up or uploads.",
+    "url": "https://localbizdocs.pages.dev/tools/freelance-invoice-generator/"
+  },
+  {
+    "site": "LocalBizDocs",
+    "origin": "https://localbizdocs.pages.dev",
+    "slug": "1099-contractor-invoice-generator",
+    "name": "1099 Contractor Invoice Generator",
+    "category": "Invoices & Receipts",
+    "description": "Generate US 1099 independent contractor invoices with W-9 / EIN fields, project cost-center codes, hourly line items, and instant PDF print.",
+    "url": "https://localbizdocs.pages.dev/tools/1099-contractor-invoice-generator/"
+  },
+  {
+    "site": "LocalBizDocs",
+    "origin": "https://localbizdocs.pages.dev",
+    "slug": "consulting-invoice-generator",
+    "name": "Consulting Invoice Generator",
+    "category": "Invoices & Receipts",
+    "description": "Create executive-ready consulting invoices with MSA engagement references, advisory rates, reimbursable items, and instant PDF export.",
+    "url": "https://localbizdocs.pages.dev/tools/consulting-invoice-generator/"
+  },
+  {
+    "site": "LocalBizDocs",
+    "origin": "https://localbizdocs.pages.dev",
+    "slug": "web-design-invoice-generator",
+    "name": "Web Design Invoice Generator",
+    "category": "Invoices & Receipts",
+    "description": "Generate web design and development invoices with deposit deductions, milestone pricing, domain references, and instant browser PDF export.",
+    "url": "https://localbizdocs.pages.dev/tools/web-design-invoice-generator/"
+  },
+  {
+    "site": "LocalBizDocs",
+    "origin": "https://localbizdocs.pages.dev",
+    "slug": "photography-invoice-generator",
+    "name": "Photography Invoice Generator",
+    "category": "Invoices & Receipts",
+    "description": "Create commercial and event photography invoices with shoot dates, retouching counts, usage licensing fees, deposit tracking, and PDF print.",
+    "url": "https://localbizdocs.pages.dev/tools/photography-invoice-generator/"
+  },
+  {
+    "site": "LocalBizDocs",
+    "origin": "https://localbizdocs.pages.dev",
+    "slug": "plumbing-hvac-service-invoice-generator",
+    "name": "Plumbing & HVAC Service Invoice Generator",
+    "category": "Invoices & Receipts",
+    "description": "Generate field service invoices for plumbing, HVAC, and repair trades with license numbers, ticket IDs, labor & parts tax, and print-ready PDF.",
+    "url": "https://localbizdocs.pages.dev/tools/plumbing-hvac-service-invoice-generator/"
+  },
+  {
+    "site": "LocalBizDocs",
+    "origin": "https://localbizdocs.pages.dev",
+    "slug": "hourly-time-log-invoice-generator",
+    "name": "Hourly Time-Log Invoice Generator",
+    "category": "Invoices & Receipts",
+    "description": "Create itemized hourly time-log invoices with billing periods, fractional hours (0.25/0.5), hourly rates, and instant PDF or Markdown export.",
+    "url": "https://localbizdocs.pages.dev/tools/hourly-time-log-invoice-generator/"
+  },
+  {
+    "site": "LocalBizDocs",
+    "origin": "https://localbizdocs.pages.dev",
+    "slug": "monthly-retainer-invoice-generator",
+    "name": "Monthly Retainer Invoice Generator",
+    "category": "Invoices & Receipts",
+    "description": "Generate recurring monthly retainer invoices with billing month labels, reserved-capacity terms, overage hours, and print-ready PDF.",
+    "url": "https://localbizdocs.pages.dev/tools/monthly-retainer-invoice-generator/"
+  },
+  {
+    "site": "LocalBizDocs",
+    "origin": "https://localbizdocs.pages.dev",
+    "slug": "proforma-invoice-generator",
+    "name": "Proforma Invoice Generator",
+    "category": "Invoices & Receipts",
+    "description": "Create a preliminary proforma invoice with Incoterms, validity dates, HS codes, deposit terms, and multi-currency support—100% browser-local.",
+    "url": "https://localbizdocs.pages.dev/tools/proforma-invoice-generator/"
+  },
+  {
+    "site": "LocalBizDocs",
+    "origin": "https://localbizdocs.pages.dev",
+    "slug": "commercial-invoice-generator",
+    "name": "Commercial Invoice Generator",
+    "category": "Invoices & Receipts",
+    "description": "Build international shipping commercial invoices with HS codes, country of origin, carrier waybill/AWB, Incoterms, and exporter declaration.",
+    "url": "https://localbizdocs.pages.dev/tools/commercial-invoice-generator/"
+  },
+  {
+    "site": "LocalBizDocs",
+    "origin": "https://localbizdocs.pages.dev",
+    "slug": "rent-receipt-generator",
+    "name": "Rent Receipt Generator",
+    "category": "Invoices & Receipts",
+    "description": "Generate printable residential or commercial rent receipts with rental period, payment method, remaining balance, and landlord signature lines.",
+    "url": "https://localbizdocs.pages.dev/tools/rent-receipt-generator/"
+  },
+  {
+    "site": "LocalBizDocs",
+    "origin": "https://localbizdocs.pages.dev",
+    "slug": "payment-cash-receipt-generator",
+    "name": "Payment & Cash Receipt Generator",
+    "category": "Invoices & Receipts",
+    "description": "Create an official payment or cash receipt for services, deposits, or goods sold. 100% browser-local with signature lines and instant PDF print.",
+    "url": "https://localbizdocs.pages.dev/tools/payment-cash-receipt-generator/"
+  },
+  {
+    "site": "LocalBizDocs",
+    "origin": "https://localbizdocs.pages.dev",
+    "slug": "project-quote-estimate-generator",
+    "name": "Project Quote & Estimate Generator",
+    "category": "Quotes, POs & Work Orders",
+    "description": "Create formal project quotes and cost estimates with itemized deliverables, expiration dates, tax/discounts, and client approval signature lines.",
+    "url": "https://localbizdocs.pages.dev/tools/project-quote-estimate-generator/"
+  },
+  {
+    "site": "LocalBizDocs",
+    "origin": "https://localbizdocs.pages.dev",
+    "slug": "purchase-order-generator",
+    "name": "Purchase Order (PO) Generator",
+    "category": "Quotes, POs & Work Orders",
+    "description": "Generate formal business Purchase Orders (POs) with PO numbers, ship-to details, FOB shipping terms, SKU quantities, sales tax, and approval signatures.",
+    "url": "https://localbizdocs.pages.dev/tools/purchase-order-generator/"
+  },
+  {
+    "site": "LocalBizDocs",
+    "origin": "https://localbizdocs.pages.dev",
+    "slug": "work-order-generator",
+    "name": "Work Order Generator",
+    "category": "Quotes, POs & Work Orders",
+    "description": "Create printable field service and maintenance work orders with job site/asset IDs, labor & materials estimates, SLA notes, and authorization signatures.",
+    "url": "https://localbizdocs.pages.dev/tools/work-order-generator/"
+  },
+  {
+    "site": "LocalBizDocs",
+    "origin": "https://localbizdocs.pages.dev",
+    "slug": "scope-of-work-generator",
+    "name": "Scope of Work (SOW) Generator",
+    "category": "Quotes, POs & Work Orders",
+    "description": "Draft a clear Scope of Work (SOW) with objectives, in-scope deliverables, explicit exclusions, milestone payments, and change control—100% browser-local.",
+    "url": "https://localbizdocs.pages.dev/tools/scope-of-work-generator/"
+  },
+  {
+    "site": "LocalBizDocs",
+    "origin": "https://localbizdocs.pages.dev",
+    "slug": "change-order-generator",
+    "name": "Change Order Generator",
+    "category": "Quotes, POs & Work Orders",
+    "description": "Generate formal project Change Orders referencing your original SOW or contract, itemized cost impact, schedule extension, and dual signature lines.",
+    "url": "https://localbizdocs.pages.dev/tools/change-order-generator/"
+  },
+  {
+    "site": "LocalBizDocs",
+    "origin": "https://localbizdocs.pages.dev",
+    "slug": "packing-slip-generator",
+    "name": "Packing Slip Generator",
+    "category": "Quotes, POs & Work Orders",
+    "description": "Create clean, price-free shipping packing slips with SKU descriptions, quantities shipped, customer PO numbers, carrier tracking, and inspection notes.",
+    "url": "https://localbizdocs.pages.dev/tools/packing-slip-generator/"
+  },
+  {
+    "site": "LocalBizDocs",
+    "origin": "https://localbizdocs.pages.dev",
+    "slug": "bill-of-sale-generator",
+    "name": "Bill of Sale Generator",
+    "category": "Quotes, POs & Work Orders",
+    "description": "Generate a printable Bill of Sale for equipment, machinery, or personal property with serial numbers, purchase price, as-is terms, and signature blocks.",
+    "url": "https://localbizdocs.pages.dev/tools/bill-of-sale-generator/"
+  },
+  {
+    "site": "LocalBizDocs",
+    "origin": "https://localbizdocs.pages.dev",
+    "slug": "simple-promissory-note-generator",
+    "name": "Simple Promissory Note Generator",
+    "category": "Quotes, POs & Work Orders",
+    "description": "Draft an unsecured simple promissory note with principal amount, annual interest rate, repayment schedule, prepayment terms, and signature lines.",
+    "url": "https://localbizdocs.pages.dev/tools/simple-promissory-note-generator/"
+  },
+  {
+    "site": "LocalBizDocs",
+    "origin": "https://localbizdocs.pages.dev",
+    "slug": "independent-contractor-agreement-generator",
+    "name": "Independent Contractor Agreement Generator",
+    "category": "Freelance Contracts & Notices",
+    "description": "Generate a US 1099 Independent Contractor Agreement with scope of services, IP assignment, confidentiality, termination notice, and signature blocks.",
+    "url": "https://localbizdocs.pages.dev/tools/independent-contractor-agreement-generator/"
+  },
+  {
+    "site": "LocalBizDocs",
+    "origin": "https://localbizdocs.pages.dev",
+    "slug": "mutual-nda-generator",
+    "name": "Mutual NDA Generator",
+    "category": "Freelance Contracts & Notices",
+    "description": "Create a clean Mutual Non-Disclosure Agreement (NDA) for partnerships, vendors, or M&A talks. 100% browser-local with standard exclusions and signature blocks.",
+    "url": "https://localbizdocs.pages.dev/tools/mutual-nda-generator/"
+  },
+  {
+    "site": "LocalBizDocs",
+    "origin": "https://localbizdocs.pages.dev",
+    "slug": "one-way-nda-generator",
+    "name": "One-Way NDA Generator",
+    "category": "Freelance Contracts & Notices",
+    "description": "Generate a unilateral One-Way Non-Disclosure Agreement to protect proprietary specs, pitch decks, or source code shared with contractors or vendors.",
+    "url": "https://localbizdocs.pages.dev/tools/one-way-nda-generator/"
+  },
+  {
+    "site": "LocalBizDocs",
+    "origin": "https://localbizdocs.pages.dev",
+    "slug": "freelance-web-development-contract-generator",
+    "name": "Freelance Web Development Contract Generator",
+    "category": "Freelance Contracts & Notices",
+    "description": "Draft a web design & development contract with 50/50 milestone payments, revision caps, IP transfer on payment, browser support, and signature blocks.",
+    "url": "https://localbizdocs.pages.dev/tools/freelance-web-development-contract-generator/"
+  },
+  {
+    "site": "LocalBizDocs",
+    "origin": "https://localbizdocs.pages.dev",
+    "slug": "consulting-agreement-generator",
+    "name": "Consulting Agreement Generator",
+    "category": "Freelance Contracts & Notices",
+    "description": "Create a professional Consulting Services Agreement with advisory scope, retainer/hourly fees, liability cap, non-exclusivity, and termination terms.",
+    "url": "https://localbizdocs.pages.dev/tools/consulting-agreement-generator/"
+  },
+  {
+    "site": "LocalBizDocs",
+    "origin": "https://localbizdocs.pages.dev",
+    "slug": "photography-release-generator",
+    "name": "Photography Release Generator",
+    "category": "Freelance Contracts & Notices",
+    "description": "Generate a photography print release and copyright license granting clients personal or commercial usage rights while retaining photographer copyright.",
+    "url": "https://localbizdocs.pages.dev/tools/photography-release-generator/"
+  },
+  {
+    "site": "LocalBizDocs",
+    "origin": "https://localbizdocs.pages.dev",
+    "slug": "model-release-generator",
+    "name": "Model Release Generator",
+    "category": "Freelance Contracts & Notices",
+    "description": "Create an adult (18+) Model Release Form for commercial photo and video shoots with likeness rights, consideration, waiver, and signature lines.",
+    "url": "https://localbizdocs.pages.dev/tools/model-release-generator/"
+  },
+  {
+    "site": "LocalBizDocs",
+    "origin": "https://localbizdocs.pages.dev",
+    "slug": "cease-and-desist-letter-generator",
+    "name": "Cease & Desist Letter Generator",
+    "category": "Freelance Contracts & Notices",
+    "description": "Draft a formal Cease and Desist notice for copyright infringement, trademark misuse, NDA breach, or defamation with compliance deadlines and PDF print.",
+    "url": "https://localbizdocs.pages.dev/tools/cease-and-desist-letter-generator/"
+  },
+  {
+    "site": "LocalBizDocs",
+    "origin": "https://localbizdocs.pages.dev",
+    "slug": "payment-demand-letter-generator",
+    "name": "Payment Demand Letter Generator",
+    "category": "Freelance Contracts & Notices",
+    "description": "Create a formal final payment demand letter for overdue invoices with past-due balance, final 10-day deadline, and small-claims / collections notice.",
+    "url": "https://localbizdocs.pages.dev/tools/payment-demand-letter-generator/"
+  },
+  {
+    "site": "LocalBizDocs",
+    "origin": "https://localbizdocs.pages.dev",
+    "slug": "late-invoice-reminder-generator",
+    "name": "Late Invoice Reminder Generator",
+    "category": "Freelance Contracts & Notices",
+    "description": "Generate polite, firm, or urgent past-due invoice reminder messages with invoice numbers, due dates, balance due, and payment instructions.",
+    "url": "https://localbizdocs.pages.dev/tools/late-invoice-reminder-generator/"
+  },
+  {
+    "site": "LocalBizDocs",
+    "origin": "https://localbizdocs.pages.dev",
+    "slug": "saas-privacy-policy-generator",
+    "name": "SaaS Privacy Policy Generator",
+    "category": "Compliance & Policy Generators",
+    "description": "Generate a GDPR & CCPA-aligned SaaS Privacy Policy covering account data, Stripe billing, subprocessors, retention, and deletion rights—100% browser-local.",
+    "url": "https://localbizdocs.pages.dev/tools/saas-privacy-policy-generator/"
+  },
+  {
+    "site": "LocalBizDocs",
+    "origin": "https://localbizdocs.pages.dev",
+    "slug": "ecommerce-privacy-policy-generator",
+    "name": "E-Commerce Privacy Policy Generator",
+    "category": "Compliance & Policy Generators",
+    "description": "Create an E-Commerce Privacy Policy for Shopify, WooCommerce, or Stripe storefronts covering order data, PCI payment partners, carriers, and consumer rights.",
+    "url": "https://localbizdocs.pages.dev/tools/ecommerce-privacy-policy-generator/"
+  },
+  {
+    "site": "LocalBizDocs",
+    "origin": "https://localbizdocs.pages.dev",
+    "slug": "blog-content-privacy-policy-generator",
+    "name": "Blog & Content Privacy Policy Generator",
+    "category": "Compliance & Policy Generators",
+    "description": "Generate a Privacy Policy for blogs, newsletters, and content sites using Google AdSense, display ads, affiliate networks, and privacy-friendly analytics.",
+    "url": "https://localbizdocs.pages.dev/tools/blog-content-privacy-policy-generator/"
+  },
+  {
+    "site": "LocalBizDocs",
+    "origin": "https://localbizdocs.pages.dev",
+    "slug": "mobile-app-privacy-policy-generator",
+    "name": "Mobile App Privacy Policy Generator",
+    "category": "Compliance & Policy Generators",
+    "description": "Generate an Apple App Store & Google Play Store Privacy Policy covering device permissions, on-device storage, third-party SDKs, and account deletion.",
+    "url": "https://localbizdocs.pages.dev/tools/mobile-app-privacy-policy-generator/"
+  },
+  {
+    "site": "LocalBizDocs",
+    "origin": "https://localbizdocs.pages.dev",
+    "slug": "terms-of-service-generator",
+    "name": "Terms of Service Generator",
+    "category": "Compliance & Policy Generators",
+    "description": "Create clear Website & SaaS Terms of Service covering acceptable use, intellectual property ownership, AS-IS disclaimers, liability limits, and governing law.",
+    "url": "https://localbizdocs.pages.dev/tools/terms-of-service-generator/"
+  },
+  {
+    "site": "LocalBizDocs",
+    "origin": "https://localbizdocs.pages.dev",
+    "slug": "cookie-policy-generator",
+    "name": "Cookie Policy Generator",
+    "category": "Compliance & Policy Generators",
+    "description": "Generate a clear Cookie Policy disclosing strictly necessary cookies, localStorage preferences, analytics/ad cookies, and browser opt-out controls.",
+    "url": "https://localbizdocs.pages.dev/tools/cookie-policy-generator/"
+  },
+  {
+    "site": "LocalBizDocs",
+    "origin": "https://localbizdocs.pages.dev",
+    "slug": "refund-return-policy-generator",
+    "name": "Refund & Return Policy Generator",
+    "category": "Compliance & Policy Generators",
+    "description": "Create a transparent Refund & Return Policy with customizable return windows, physical or digital product rules, RMA steps, and refund processing timelines.",
+    "url": "https://localbizdocs.pages.dev/tools/refund-return-policy-generator/"
+  },
+  {
+    "site": "LocalBizDocs",
+    "origin": "https://localbizdocs.pages.dev",
+    "slug": "dmca-copyright-notice-generator",
+    "name": "DMCA Copyright Notice Generator",
+    "category": "Compliance & Policy Generators",
+    "description": "Generate a 17 U.S.C. § 512 DMCA Copyright Policy with designated agent contact details, required takedown elements, and counter-notification procedures.",
+    "url": "https://localbizdocs.pages.dev/tools/dmca-copyright-notice-generator/"
+  },
+  {
+    "site": "LocalBizDocs",
+    "origin": "https://localbizdocs.pages.dev",
+    "slug": "affiliate-ftc-disclosure-generator",
+    "name": "Affiliate FTC Disclosure Generator",
+    "category": "Compliance & Policy Generators",
+    "description": "Generate an FTC-compliant Affiliate Disclosure for blogs, review sites, and SaaS comparison pages covering Amazon Associates, Impact, and PartnerStack.",
+    "url": "https://localbizdocs.pages.dev/tools/affiliate-ftc-disclosure-generator/"
+  },
+  {
+    "site": "LocalBizDocs",
+    "origin": "https://localbizdocs.pages.dev",
+    "slug": "website-disclaimer-generator",
+    "name": "Website Disclaimer Generator",
+    "category": "Compliance & Policy Generators",
+    "description": "Generate a clear Website Disclaimer for blogs, calculators, and business tool sites excluding professional legal, financial, tax, or medical advice.",
+    "url": "https://localbizdocs.pages.dev/tools/website-disclaimer-generator/"
   }
 ]
