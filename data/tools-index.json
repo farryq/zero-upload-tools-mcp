@@ -837,6 +837,222 @@
     "url": "https://1099calc.pages.dev/tools/hsa-self-employed-tax-savings-calculator/"
   },
   {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "s-corp-reasonable-salary-calculator",
+    "name": "S-Corp Reasonable Salary Calculator",
+    "category": "Core Tax",
+    "description": "Find your optimal S-Corp reasonable W-2 salary vs K-1 distribution split, FICA tax savings, QBI impact, and net annual savings over an LLC. 100% browser-local.",
+    "url": "https://1099calc.pages.dev/tools/s-corp-reasonable-salary-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "1099-k-threshold-calculator",
+    "name": "1099-K Payment App Threshold Calculator",
+    "category": "Core Tax",
+    "description": "Check if your PayPal, Venmo, Cash App, or Etsy sales trigger Form 1099-K and separate non-taxable personal reimbursements from taxable business profit.",
+    "url": "https://1099calc.pages.dev/tools/1099-k-threshold-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "uber-doordash-mileage-profit-calculator",
+    "name": "Uber & DoorDash Mileage Profit Calculator",
+    "category": "Pay & Rates",
+    "description": "Calculate your true Uber, Lyft, DoorDash, or Instacart cash profit after gas, $0.70/mi IRS mileage deduction, and 15.3% self-employment tax.",
+    "url": "https://1099calc.pages.dev/tools/uber-doordash-mileage-profit-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "creator-onlyfans-quarterly-tax-calculator",
+    "name": "Creator & OnlyFans Quarterly Tax Calculator",
+    "category": "Deductions & Business",
+    "description": "Estimate your OnlyFans, Patreon, Twitch, or YouTube 1099-NEC quarterly taxes after platform fees, studio gear, lighting, and home office write-offs.",
+    "url": "https://1099calc.pages.dev/tools/creator-onlyfans-quarterly-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "freelance-after-tax-hourly-rate-calculator",
+    "name": "Freelance After-Tax Hourly Rate Calculator",
+    "category": "Pay & Rates",
+    "description": "Convert your gross freelance hourly rate into your true after-tax hourly pay after business expenses, 15.3% SE tax, federal brackets, and state tax.",
+    "url": "https://1099calc.pages.dev/tools/freelance-after-tax-hourly-rate-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "home-office-simplified-vs-regular-calculator",
+    "name": "Home Office Simplified vs Regular Calculator",
+    "category": "Deductions & Business",
+    "description": "Compare the IRS Simplified Method ($5/sq ft up to $1,500) against the Regular Method (actual rent, mortgage interest, utilities) to maximize your write-off.",
+    "url": "https://1099calc.pages.dev/tools/home-office-simplified-vs-regular-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "sep-ira-vs-solo-401k-calculator",
+    "name": "SEP IRA vs Solo 401(k) Calculator",
+    "category": "Deductions & Business",
+    "description": "Compare 2025/2026 SEP IRA vs Solo 401(k) maximum contributions, catch-up limits, and tax savings for self-employed 1099 freelancers.",
+    "url": "https://1099calc.pages.dev/tools/sep-ira-vs-solo-401k-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "self-employed-health-insurance-aca-calculator",
+    "name": "Self-Employed Health Insurance & ACA Calculator",
+    "category": "Deductions & Business",
+    "description": "Calculate your IRS Form 7206 self-employed health insurance deduction, MAGI reduction, and estimated ACA Marketplace premium tax credit savings.",
+    "url": "https://1099calc.pages.dev/tools/self-employed-health-insurance-aca-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "quarterly-tax-penalty-estimator",
+    "name": "Quarterly Tax Penalty Estimator",
+    "category": "Core Tax",
+    "description": "Estimate your IRS Form 2210 underpayment penalty for missed or short 1040-ES quarterly payments and check your 90% / 100% / 110% safe harbor.",
+    "url": "https://1099calc.pages.dev/tools/quarterly-tax-penalty-estimator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "1099-vs-w2-job-offer-calculator",
+    "name": "1099 vs W-2 Job Offer Calculator",
+    "category": "Pay & Rates",
+    "description": "Compare a W-2 salary + 401(k) match + health insurance + PTO against a 1099 contract offer to find your exact break-even hourly rate.",
+    "url": "https://1099calc.pages.dev/tools/1099-vs-w2-job-offer-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "etsy-shopify-profit-tax-calculator",
+    "name": "Etsy & Shopify Profit & Tax Calculator",
+    "category": "Deductions & Business",
+    "description": "Calculate true Etsy and Shopify store profit margins and 1099-K self-employment + income taxes after COGS, platform fees, shipping, and ad spend.",
+    "url": "https://1099calc.pages.dev/tools/etsy-shopify-profit-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "crypto-income-staking-tax-calculator",
+    "name": "Crypto Income & Staking Tax Calculator",
+    "category": "Core Tax",
+    "description": "Estimate ordinary/self-employment tax on crypto freelance payments & staking rewards plus short- or long-term capital gains tax when sold.",
+    "url": "https://1099calc.pages.dev/tools/crypto-income-staking-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "real-estate-agent-commission-split-tax-calculator",
+    "name": "Real Estate Agent Commission Split Tax Calculator",
+    "category": "Pay & Rates",
+    "description": "Calculate your net Realtor take-home pay per deal after brokerage split, desk/MLS fees, $0.70/mi showing mileage, and 1099 taxes.",
+    "url": "https://1099calc.pages.dev/tools/real-estate-agent-commission-split-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "llc-state-fee-estimator",
+    "name": "LLC State Fee Estimator",
+    "category": "Deductions & Business",
+    "description": "Estimate your state LLC formation filing fee, annual report or franchise tax (including CA $800 & gross receipts tiers), and 5-year compliance cost.",
+    "url": "https://1099calc.pages.dev/tools/llc-state-fee-estimator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "2026-marginal-vs-effective-tax-bracket-calculator",
+    "name": "2026 Marginal vs Effective Tax Bracket Calculator",
+    "category": "Core Tax",
+    "description": "Find your 2025/2026 federal marginal tax bracket, combined SE + state marginal rate on your next $1,000, and true effective tax rate.",
+    "url": "https://1099calc.pages.dev/tools/2026-marginal-vs-effective-tax-bracket-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "mfj-vs-mfs-1099-tax-calculator",
+    "name": "MFJ vs MFS 1099 Tax Calculator",
+    "category": "Core Tax",
+    "description": "Compare Married Filing Jointly (MFJ) vs Married Filing Separately (MFS) for 1099 couples, including QBI phaseouts and state tax.",
+    "url": "https://1099calc.pages.dev/tools/mfj-vs-mfs-1099-tax-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "side-hustle-w4-withholding-calculator",
+    "name": "Side Hustle W-4 Withholding Calculator",
+    "category": "Core Tax",
+    "description": "Calculate the exact extra dollar amount to put on Form W-4 Step 4(c) so your day-job paycheck covers 100% of your side-hustle 1099 taxes.",
+    "url": "https://1099calc.pages.dev/tools/side-hustle-w4-withholding-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "per-diem-meal-deduction-calculator",
+    "name": "Per Diem & Meal Deduction Calculator",
+    "category": "Deductions & Business",
+    "description": "Calculate your Schedule C travel meal deduction using GSA M&IE per diem rates (50% standard or 80% DOT), 75% first/last day proration, and lodging.",
+    "url": "https://1099calc.pages.dev/tools/per-diem-meal-deduction-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "section-179-vs-bonus-depreciation-calculator",
+    "name": "Section 179 vs Bonus Depreciation Calculator",
+    "category": "Deductions & Business",
+    "description": "Compare Year-1 Section 179 expensing vs Bonus Depreciation for business equipment, laptops, and heavy vehicles, including net income caps.",
+    "url": "https://1099calc.pages.dev/tools/section-179-vs-bonus-depreciation-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "freelancer-emergency-tax-reserve-calculator",
+    "name": "Freelancer Emergency Tax Reserve Calculator",
+    "category": "Core Tax",
+    "description": "Calculate the exact percentage to set aside from every 1099 invoice plus your recommended 3–6 month personal and business cash runway.",
+    "url": "https://1099calc.pages.dev/tools/freelancer-emergency-tax-reserve-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "hsa-triple-tax-savings-calculator",
+    "name": "HSA Triple Tax Savings Calculator",
+    "category": "Deductions & Business",
+    "description": "Calculate 2025/2026 HSA contribution limits ($4,300 / $8,550), Year-1 federal + state tax savings, and long-term tax-free compounding.",
+    "url": "https://1099calc.pages.dev/tools/hsa-triple-tax-savings-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "irs-late-filing-penalty-calculator",
+    "name": "IRS Late Filing Penalty Calculator",
+    "category": "Core Tax",
+    "description": "Estimate IRS Failure-to-File (5%/month), Failure-to-Pay (0.5%/month), minimum 60-day penalties, and accruing IRS interest on unpaid 1099 taxes.",
+    "url": "https://1099calc.pages.dev/tools/irs-late-filing-penalty-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "vehicle-actual-vs-mileage-deduction-calculator",
+    "name": "Vehicle Actual Expense vs Mileage Calculator",
+    "category": "Deductions & Business",
+    "description": "Compare the 2025/2026 IRS $0.70/mile standard deduction against actual car expenses (gas, insurance, repairs, depreciation) for Schedule C.",
+    "url": "https://1099calc.pages.dev/tools/vehicle-actual-vs-mileage-deduction-calculator/"
+  },
+  {
+    "site": "1099Calc",
+    "origin": "https://1099calc.pages.dev",
+    "slug": "1099-b-stock-rsu-tax-calculator",
+    "name": "1099-B Capital Gains Tax Calculator",
+    "category": "Core Tax",
+    "description": "Estimate federal short-term vs long-term capital gains tax, 3.8% NIIT surtax, and state tax on 1099-B stock and ETF sales alongside 1099 income.",
+    "url": "https://1099calc.pages.dev/tools/1099-b-stock-rsu-tax-calculator/"
+  },
+  {
     "site": "ListingPix",
     "origin": "https://listingpix-app.pages.dev",
     "slug": "etsy-image-resizer",
@@ -1368,6 +1584,276 @@
     "url": "https://listingpix-app.pages.dev/tools/real-estate-listing-watermark-tool/"
   },
   {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "amazon-white-background-padder",
+    "name": "Amazon Pure White Background Padder",
+    "category": "Platform Resizers",
+    "description": "Pad any product photo onto a pure #FFFFFF 2000×2000 px Amazon main image frame with 85% product fill margin. 100% browser-local — zero uploads.",
+    "url": "https://listingpix-app.pages.dev/tools/amazon-white-background-padder/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "shopify-1-1-4-5-converter",
+    "name": "Shopify 1:1 & 4:5 Converter",
+    "category": "Platform Resizers",
+    "description": "Convert mixed supplier product photos into uniform Shopify 1:1 (2048×2048) squares or 4:5 (1600×2000) apparel portrait cards locally in your browser.",
+    "url": "https://listingpix-app.pages.dev/tools/shopify-1-1-4-5-converter/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "offerup-image-resizer",
+    "name": "OfferUp Listing Image Resizer",
+    "category": "Platform Resizers",
+    "description": "Resize OfferUp listing photos to crisp 1080×1080 px squares or 1200×900 px 4:3 frames so local buyers see your full item without feed cropping.",
+    "url": "https://listingpix-app.pages.dev/tools/offerup-image-resizer/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "craigslist-image-resizer",
+    "name": "Craigslist Photo Resizer",
+    "category": "Platform Resizers",
+    "description": "Resize Craigslist photos to 1200×900 px (4:3) or 800×600 px JPGs locally so listings upload fast without blurry server recompression.",
+    "url": "https://listingpix-app.pages.dev/tools/craigslist-image-resizer/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "cargurus-photo-resizer",
+    "name": "CarGurus Vehicle Photo Resizer",
+    "category": "Platform Resizers",
+    "description": "Resize dealer and private-party vehicle photos to CarGurus 1600×1200 px (4:3) or 1024×768 px JPGs locally in your browser.",
+    "url": "https://listingpix-app.pages.dev/tools/cargurus-photo-resizer/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "cars-com-photo-resizer",
+    "name": "Cars.com Dealer Photo Resizer",
+    "category": "Platform Resizers",
+    "description": "Resize vehicle listing photos for Cars.com to 1600×1200 px (4:3) or 1920×1080 px (16:9) locally in your browser.",
+    "url": "https://listingpix-app.pages.dev/tools/cars-com-photo-resizer/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "autotrader-photo-resizer",
+    "name": "AutoTrader Car Photo Resizer",
+    "category": "Platform Resizers",
+    "description": "Resize vehicle photos for AutoTrader listings to 1600×1200 px (4:3) or 1920×1080 px (16:9) 100% locally in your browser.",
+    "url": "https://listingpix-app.pages.dev/tools/autotrader-photo-resizer/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "instagram-carousel-splitter",
+    "name": "Instagram 1080×1350 Carousel Splitter",
+    "category": "Enhancement & Collages",
+    "description": "Split any wide or panoramic product or interior photo into 2–10 seamless 1080×1350 (4:5) or 1080×1080 Instagram carousel slides and download as ZIP.",
+    "url": "https://listingpix-app.pages.dev/tools/instagram-carousel-splitter/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "pinterest-2-3-resizer",
+    "name": "Pinterest 2:3 Pin Resizer",
+    "category": "Platform Resizers",
+    "description": "Resize and pad product photos to Pinterest’s official 2:3 vertical ratio (1000×1500 px or 2000×3000 px) locally in your browser.",
+    "url": "https://listingpix-app.pages.dev/tools/pinterest-2-3-resizer/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "youtube-thumbnail-resizer-compressor",
+    "name": "YouTube Thumbnail 1280×720 & <2MB Compressor",
+    "category": "Platform Resizers",
+    "description": "Resize any image to 1280×720 px (16:9) and compress strictly under YouTube’s 2 MB thumbnail limit locally in your browser.",
+    "url": "https://listingpix-app.pages.dev/tools/youtube-thumbnail-resizer-compressor/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "virtual-twilight-photo-enhancer",
+    "name": "Virtual Twilight Real Estate Enhancer",
+    "category": "Real Estate & Rentals",
+    "description": "Give real estate exterior and interior photos a warm virtual twilight look with golden window highlights and cool dusk shadows locally in your browser.",
+    "url": "https://listingpix-app.pages.dev/tools/virtual-twilight-photo-enhancer/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "listing-price-badge-overlay",
+    "name": "Listing Price & Promo Badge Overlay",
+    "category": "Enhancement & Collages",
+    "description": "Add customizable price tags, SALE, NEW ARRIVAL, FREE SHIPPING, or JUST LISTED pill badges to product and property photos locally.",
+    "url": "https://listingpix-app.pages.dev/tools/listing-price-badge-overlay/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "batch-seo-filename-slugger",
+    "name": "Batch SEO Filename Slugger & ZIP",
+    "category": "Converters & Bulk",
+    "description": "Bulk rename IMG_1234.JPG photos into clean, Google-friendly hyphenated SEO filenames (product-name-01.jpg) and download as a single ZIP locally.",
+    "url": "https://listingpix-app.pages.dev/tools/batch-seo-filename-slugger/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "exif-gps-viewer-stripper",
+    "name": "EXIF & GPS Viewer + Stripper",
+    "category": "Checkers & Utilities",
+    "description": "Inspect hidden camera model, timestamp, and exact GPS latitude/longitude inside JPEG photos locally, then strip all metadata in 1 click.",
+    "url": "https://listingpix-app.pages.dev/tools/exif-gps-viewer-stripper/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "bulk-avif-webp-png-jpeg-converter",
+    "name": "Bulk AVIF, WebP, PNG & JPEG Converter",
+    "category": "Converters & Bulk",
+    "description": "Batch convert up to 20 images between AVIF, WebP, PNG, and JPEG locally in your browser and download all converted files as a ZIP.",
+    "url": "https://listingpix-app.pages.dev/tools/bulk-avif-webp-png-jpeg-converter/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "compress-image-to-50kb",
+    "name": "Compress Image to 50 KB",
+    "category": "Compressors",
+    "description": "Compress JPG or WebP images strictly under 50 KB using binary-search quality optimization. 100% browser-local — zero uploads.",
+    "url": "https://listingpix-app.pages.dev/tools/compress-image-to-50kb/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "compress-image-to-250kb",
+    "name": "Compress Image to 250 KB",
+    "category": "Compressors",
+    "description": "Compress product photos strictly under 250 KB in JPG or WebP format for fast mobile store loading. 100% browser-local.",
+    "url": "https://listingpix-app.pages.dev/tools/compress-image-to-250kb/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "compress-image-to-2mb",
+    "name": "Compress Image to 2 MB",
+    "category": "Compressors",
+    "description": "Compress large DSLR or PNG photos strictly under 2 MB for YouTube thumbnails, MLS portals, and marketplace uploads locally.",
+    "url": "https://listingpix-app.pages.dev/tools/compress-image-to-2mb/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "rounded-corner-product-card-maker",
+    "name": "Rounded-Corner Product Card Maker",
+    "category": "Enhancement & Collages",
+    "description": "Add smooth rounded corners, soft drop shadows, and studio padding to product photos or app screenshots locally in your browser.",
+    "url": "https://listingpix-app.pages.dev/tools/rounded-corner-product-card-maker/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "before-after-split-comparison-generator",
+    "name": "Before/After Split Comparison Generator",
+    "category": "Enhancement & Collages",
+    "description": "Combine Before & After photos into a vertical, horizontal, or diagonal split-screen comparison graphic with customizable divider & labels locally.",
+    "url": "https://listingpix-app.pages.dev/tools/before-after-split-comparison-generator/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "favicon-app-icon-generator",
+    "name": "Favicon & App Icon Pack Generator",
+    "category": "Converters & Bulk",
+    "description": "Generate multi-resolution favicon.ico (16/32/48px), Apple Touch Icon (180×180), PWA icons (192/512px), and site.webmanifest in one ZIP locally.",
+    "url": "https://listingpix-app.pages.dev/tools/favicon-app-icon-generator/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "poshmark-4-5-portrait-resizer",
+    "name": "Poshmark & Depop 4:5 Portrait Resizer",
+    "category": "Platform Resizers",
+    "description": "Resize full-length apparel & outfit photos to 4:5 (1080×1350 px) or 1:1 (1280×1280 px) for Poshmark, Depop, and Vinted locally.",
+    "url": "https://listingpix-app.pages.dev/tools/poshmark-4-5-portrait-resizer/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "ebay-gallery-white-border-maker",
+    "name": "eBay Gallery 1600×1600 White Border Maker",
+    "category": "Platform Resizers",
+    "description": "Pad product photos onto a clean 1600×1600 px pure white square for eBay zoom galleries 100% locally in your browser.",
+    "url": "https://listingpix-app.pages.dev/tools/ebay-gallery-white-border-maker/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "real-estate-hdr-contrast-enhancer",
+    "name": "Real Estate HDR Contrast & Clarity Enhancer",
+    "category": "Real Estate & Rentals",
+    "description": "Boost interior brightness, micro-contrast, and sharpness for MLS, Airbnb, and Zillow property photos 100% locally in your browser.",
+    "url": "https://listingpix-app.pages.dev/tools/real-estate-hdr-contrast-enhancer/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "product-drop-shadow-maker",
+    "name": "Product Card Drop Shadow & Margin Maker",
+    "category": "Enhancement & Collages",
+    "description": "Add clean studio drop shadows, outer padding, and optional rounded corners to product photos locally in your browser.",
+    "url": "https://listingpix-app.pages.dev/tools/product-drop-shadow-maker/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "square-1-1-social-avatar-cropper",
+    "name": "Square 1:1 Storefront Avatar & Logo Cropper",
+    "category": "Checkers & Utilities",
+    "description": "Resize and center brand logos into crisp 800×800 px or 500×500 px 1:1 squares for Etsy shop icons, Shopify, and Instagram profiles locally.",
+    "url": "https://listingpix-app.pages.dev/tools/square-1-1-social-avatar-cropper/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "9-16-tiktok-reels-cover-resizer",
+    "name": "9:16 TikTok & Reels Product Cover Resizer",
+    "category": "Platform Resizers",
+    "description": "Resize or pad product photos to 9:16 vertical (1080×1920 px) for TikTok Shop covers, Instagram Reels, and YouTube Shorts locally.",
+    "url": "https://listingpix-app.pages.dev/tools/9-16-tiktok-reels-cover-resizer/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "compress-image-to-500kb-webp",
+    "name": "500 KB WebP Optimizer",
+    "category": "Compressors",
+    "description": "Convert and compress product photos to fast-loading WebP strictly under 500 KB locally in your browser.",
+    "url": "https://listingpix-app.pages.dev/tools/compress-image-to-500kb-webp/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "real-estate-just-listed-badge-maker",
+    "name": "Real Estate \"Just Listed\" & Price Badge Maker",
+    "category": "Real Estate & Rentals",
+    "description": "Add clean JUST LISTED, OPEN HOUSE, PRICE REDUCED, or SOLD pill badges to real estate listing photos locally in your browser.",
+    "url": "https://listingpix-app.pages.dev/tools/real-estate-just-listed-badge-maker/"
+  },
+  {
+    "site": "ListingPix",
+    "origin": "https://listingpix-app.pages.dev",
+    "slug": "bulk-image-zip-packager",
+    "name": "Bulk Resize, Rename & Download as ZIP",
+    "category": "Converters & Bulk",
+    "description": "Batch resize up to 20 product or property photos, apply clean SEO filenames, and download everything in a single ZIP locally.",
+    "url": "https://listingpix-app.pages.dev/tools/bulk-image-zip-packager/"
+  },
+  {
     "site": "NoUploadPDF",
     "origin": "https://nouploadpdf.pages.dev",
     "slug": "merge-pdf-without-uploading",
@@ -1872,6 +2358,240 @@
     "url": "https://nouploadpdf.pages.dev/tools/add-confidential-footer-pdf/"
   },
   {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "pdf-to-images-zip-high-dpi",
+    "name": "PDF to PNG/JPG High-DPI ZIP",
+    "category": "Compress & Convert",
+    "description": "Convert every PDF page to crisp 150, 200, or 300 DPI PNG or JPG images and download them in a single ZIP archive 100% locally in your browser.",
+    "url": "https://nouploadpdf.pages.dev/tools/pdf-to-images-zip-high-dpi/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "images-to-pdf-booklet",
+    "name": "Images to PDF Booklet",
+    "category": "Organize & Merge",
+    "description": "Convert JPG, PNG, and WebP photos into a printable saddle-stitch PDF booklet with automatic 2-up duplex imposition in your browser.",
+    "url": "https://nouploadpdf.pages.dev/tools/images-to-pdf-booklet/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "pdf-page-size-analyzer",
+    "name": "PDF Page & Size Analyzer",
+    "category": "Organize & Merge",
+    "description": "Inspect exact PDF page dimensions in points, inches, and millimeters, detect Letter/A4/Legal sizes, orientation, and rotation 100% locally.",
+    "url": "https://nouploadpdf.pages.dev/tools/pdf-page-size-analyzer/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "extract-urls-from-pdf",
+    "name": "Extract URLs from PDF",
+    "category": "Privacy & Stamps",
+    "description": "Extract all clickable link annotations and plain-text URLs from any PDF locally in your browser and export them as CSV.",
+    "url": "https://nouploadpdf.pages.dev/tools/extract-urls-from-pdf/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "pdf-word-character-counter",
+    "name": "PDF Word & Character Counter",
+    "category": "Organize & Merge",
+    "description": "Count exact words, characters (with and without spaces), reading time, and per-page word breakdown in any PDF 100% locally.",
+    "url": "https://nouploadpdf.pages.dev/tools/pdf-word-character-counter/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "pdf-dark-mode-invert",
+    "name": "PDF Dark Mode Invert Exporter",
+    "category": "Compress & Convert",
+    "description": "Invert white-background PDFs into eye-friendly dark mode PDFs locally in your browser for late-night reading and studying.",
+    "url": "https://nouploadpdf.pages.dev/tools/pdf-dark-mode-invert/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "enhance-scanned-pdf-contrast",
+    "name": "Scanned PDF Contrast Enhancer",
+    "category": "Compress & Convert",
+    "description": "Boost contrast and sharpen faded scanned PDFs or convert gray scans to crisp black-and-white locally in your browser.",
+    "url": "https://nouploadpdf.pages.dev/tools/enhance-scanned-pdf-contrast/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "saddle-stitch-booklet-imposition",
+    "name": "Saddle-Stitch Booklet Imposition",
+    "category": "Organize & Merge",
+    "description": "Impose any PDF for duplex saddle-stitch booklet printing with Letter, A4, or Tabloid sheets and configurable center gutter margin.",
+    "url": "https://nouploadpdf.pages.dev/tools/saddle-stitch-booklet-imposition/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "pdf-poster-tile-splitter",
+    "name": "PDF Poster Tile Splitter",
+    "category": "Organize & Merge",
+    "description": "Split large PDF pages or posters into printable 2×2 or 3×3 grid tiles with overlap margins locally in your browser.",
+    "url": "https://nouploadpdf.pages.dev/tools/pdf-poster-tile-splitter/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "pdf-stamp-draft-copy-paid",
+    "name": "PDF Stamp (DRAFT / COPY / PAID)",
+    "category": "Privacy & Stamps",
+    "description": "Apply crisp DRAFT, COPY, PAID, APPROVED, VOID, or custom rubber stamps to every PDF page in Red, Blue, Green, or Slate offline.",
+    "url": "https://nouploadpdf.pages.dev/tools/pdf-stamp-draft-copy-paid/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "scrub-all-pdf-metadata",
+    "name": "Scrub All PDF Metadata & XMP",
+    "category": "Privacy & Stamps",
+    "description": "Deep-clean Title, Author, Creator, Producer, timestamps, and hidden XMP XML metadata streams from any PDF 100% locally.",
+    "url": "https://nouploadpdf.pages.dev/tools/scrub-all-pdf-metadata/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "flatten-pdf-annotations",
+    "name": "Flatten PDF Annotations & Forms",
+    "category": "Privacy & Stamps",
+    "description": "Lock fillable PDF form fields and annotations into static, non-editable content locally in your browser with zero uploads.",
+    "url": "https://nouploadpdf.pages.dev/tools/flatten-pdf-annotations/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "split-pdf-by-max-mb",
+    "name": "Split PDF by Max MB Size",
+    "category": "Compress & Convert",
+    "description": "Automatically split a large PDF into smaller parts under your target MB limit (e.g. 2 MB, 5 MB, 10 MB) locally in your browser.",
+    "url": "https://nouploadpdf.pages.dev/tools/split-pdf-by-max-mb/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "split-pdf-custom-ranges",
+    "name": "Split PDF by Custom Page Ranges",
+    "category": "Organize & Merge",
+    "description": "Split one PDF into multiple separate PDF files at once using custom page ranges like 1-3; 4-7; 8-10 locally in your browser.",
+    "url": "https://nouploadpdf.pages.dev/tools/split-pdf-custom-ranges/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "visual-pdf-page-reorder",
+    "name": "Visual PDF Page Reorder",
+    "category": "Organize & Merge",
+    "description": "See live page thumbnails, move pages left or right, reverse order, or delete unwanted pages 100% locally in your browser.",
+    "url": "https://nouploadpdf.pages.dev/tools/visual-pdf-page-reorder/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "deskew-rotate-odd-even-pdf",
+    "name": "Rotate Odd & Even PDF Pages",
+    "category": "Organize & Merge",
+    "description": "Fix upside-down duplex scans by rotating odd pages and even pages by different angles (0°, 90°, 180°, 270°) locally in your browser.",
+    "url": "https://nouploadpdf.pages.dev/tools/deskew-rotate-odd-even-pdf/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "print-ready-pdf-flattener",
+    "name": "Print-Ready PDF Flattener",
+    "category": "Compress & Convert",
+    "description": "Flatten transparencies, fonts, and layers at 200 or 300 DPI and standardize page sizes to US Letter or A4 for commercial printing.",
+    "url": "https://nouploadpdf.pages.dev/tools/print-ready-pdf-flattener/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "pdf-text-csv-table-extractor",
+    "name": "PDF Text & CSV Table Extractor",
+    "category": "Compress & Convert",
+    "description": "Extract tabular text from PDF invoices, bank statements, and reports into clean RFC-4180 CSV files 100% locally in your browser.",
+    "url": "https://nouploadpdf.pages.dev/tools/pdf-text-csv-table-extractor/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "receipt-invoice-pdf-bundler",
+    "name": "Receipt & Invoice PDF Bundler",
+    "category": "Organize & Merge",
+    "description": "Bundle multiple receipt PDFs and JPG/PNG photos into one numbered expense packet with an automatic summary cover page offline.",
+    "url": "https://nouploadpdf.pages.dev/tools/receipt-invoice-pdf-bundler/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "legal-exhibit-packet-builder",
+    "name": "Legal Exhibit Cover + Bates Packet",
+    "category": "Privacy & Stamps",
+    "description": "Generate a court-ready Exhibit Cover Sheet, merge multiple PDFs, and apply sequential Bates numbers in one private browser workflow.",
+    "url": "https://nouploadpdf.pages.dev/tools/legal-exhibit-packet-builder/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "pdf-outline-bookmark-inspector",
+    "name": "PDF Outline & Bookmark Inspector",
+    "category": "Organize & Merge",
+    "description": "View the full hierarchical bookmark / table-of-contents tree of any PDF with page numbers and export to Markdown offline.",
+    "url": "https://nouploadpdf.pages.dev/tools/pdf-outline-bookmark-inspector/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "pdf-structure-resave-repair",
+    "name": "PDF Structure Re-Save & Rebuild",
+    "category": "Compress & Convert",
+    "description": "Parse and cleanly re-save PDF cross-reference tables with or without object streams to fix quirks or improve compatibility offline.",
+    "url": "https://nouploadpdf.pages.dev/tools/pdf-structure-resave-repair/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "pdf-side-by-side-diff",
+    "name": "Side-by-Side PDF Visual & Text Diff",
+    "category": "Organize & Merge",
+    "description": "Compare two PDF versions side-by-side with synchronized page rendering, pixel-difference percentage, and added/removed word lists.",
+    "url": "https://nouploadpdf.pages.dev/tools/pdf-side-by-side-diff/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "pattern-redactor-ssn-email-phone",
+    "name": "Auto-Pattern PDF Redactor (SSN/Email)",
+    "category": "Privacy & Stamps",
+    "description": "Automatically scan PDFs for Social Security Numbers (SSN), email addresses, phone numbers, or custom regex and black them out locally.",
+    "url": "https://nouploadpdf.pages.dev/tools/pattern-redactor-ssn-email-phone/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "split-pdf-every-n-pages",
+    "name": "Split PDF Every N Pages",
+    "category": "Organize & Merge",
+    "description": "Split a multi-page PDF into equal chunks of N pages each (e.g. every 2, 5, or 10 pages) and download as a ZIP 100% locally.",
+    "url": "https://nouploadpdf.pages.dev/tools/split-pdf-every-n-pages/"
+  },
+  {
+    "site": "NoUploadPDF",
+    "origin": "https://nouploadpdf.pages.dev",
+    "slug": "pdf-tiled-watermark-offline",
+    "name": "Tiled Diagonal PDF Watermark",
+    "category": "Privacy & Stamps",
+    "description": "Cover every PDF page with a repeating diagonal watermark grid (e.g. CONFIDENTIAL, DRAFT, DO NOT COPY) locally in your browser.",
+    "url": "https://nouploadpdf.pages.dev/tools/pdf-tiled-watermark-offline/"
+  },
+  {
     "site": "SafeParse",
     "origin": "https://safeparse.pages.dev",
     "slug": "ai-prompt-privacy-redactor",
@@ -2214,6 +2934,303 @@
     "url": "https://safeparse.pages.dev/tools/text-diff-checker/"
   },
   {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "chatgpt-claude-token-cost-estimator",
+    "name": "ChatGPT & Claude Token Cost Estimator",
+    "category": "AI Privacy & Redaction",
+    "description": "Estimate LLM token counts, context window usage, and API costs for GPT-4o, Claude 3.7 Sonnet, o3-mini, and Gemini 2.5 locally in your browser.",
+    "url": "https://safeparse.pages.dev/tools/chatgpt-claude-token-cost-estimator/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "llm-context-chunk-splitter",
+    "name": "LLM Context Chunk Splitter",
+    "category": "AI Privacy & Redaction",
+    "description": "Split long documents, transcripts, and codebases into token-bounded chunks with configurable overlap locally for ChatGPT, Claude, and RAG pipelines.",
+    "url": "https://safeparse.pages.dev/tools/llm-context-chunk-splitter/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "har-file-privacy-scrubber",
+    "name": "HAR File Cookie & Auth Scrubber",
+    "category": "AI Privacy & Redaction",
+    "description": "Sanitize HTTP Archive (.har) files locally by redacting Cookie, Set-Cookie, Authorization headers, JWTs, and API keys before sharing bug reports.",
+    "url": "https://safeparse.pages.dev/tools/har-file-privacy-scrubber/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "jsonl-to-json-converter",
+    "name": "JSONL / NDJSON to JSON Converter",
+    "category": "Data & Config Converters",
+    "description": "Convert newline-delimited JSON (JSONL / NDJSON) logs and LLM fine-tuning datasets into a formatted JSON array 100% locally in your browser.",
+    "url": "https://safeparse.pages.dev/tools/jsonl-to-json-converter/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "json-to-jsonl-converter",
+    "name": "JSON to JSONL / NDJSON Converter",
+    "category": "Data & Config Converters",
+    "description": "Convert a JSON array of objects into compact newline-delimited JSONL / NDJSON for BigQuery, OpenAI fine-tuning, and log pipelines locally.",
+    "url": "https://safeparse.pages.dev/tools/json-to-jsonl-converter/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "jsonpath-filter-explorer",
+    "name": "JSONPath Query & Filter Explorer",
+    "category": "Data & Config Converters",
+    "description": "Query and filter JSON payloads locally using JSONPath expressions ($.users[*].email, $[?(@.age >= 30)], $..key) with instant results.",
+    "url": "https://safeparse.pages.dev/tools/jsonpath-filter-explorer/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "toml-to-json-converter",
+    "name": "TOML to JSON Converter",
+    "category": "Data & Config Converters",
+    "description": "Convert TOML configuration files (Cargo.toml, pyproject.toml, Hugo, Cloudflare wrangler.toml) into clean JSON 100% locally in your browser.",
+    "url": "https://safeparse.pages.dev/tools/toml-to-json-converter/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "json-to-toml-converter",
+    "name": "JSON to TOML Converter",
+    "category": "Data & Config Converters",
+    "description": "Convert JSON objects into readable TOML configuration files with [table] and [[array]] sections 100% locally in your browser.",
+    "url": "https://safeparse.pages.dev/tools/json-to-toml-converter/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "ini-to-json-converter",
+    "name": "INI / Properties to JSON Converter",
+    "category": "Data & Config Converters",
+    "description": "Convert .ini, .cfg, and Java .properties files with [sections] into typed JSON objects 100% locally in your browser.",
+    "url": "https://safeparse.pages.dev/tools/ini-to-json-converter/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "json-to-ini-converter",
+    "name": "JSON to INI / Properties Converter",
+    "category": "Data & Config Converters",
+    "description": "Convert JSON objects into clean [section] INI configuration files 100% locally in your browser.",
+    "url": "https://safeparse.pages.dev/tools/json-to-ini-converter/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "xml-to-yaml-converter",
+    "name": "XML to YAML Converter",
+    "category": "Data & Config Converters",
+    "description": "Convert XML documents, Maven/RSS feeds, and configs into clean, indented YAML 100% locally in your browser.",
+    "url": "https://safeparse.pages.dev/tools/xml-to-yaml-converter/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "yaml-to-xml-converter",
+    "name": "YAML to XML Converter",
+    "category": "Data & Config Converters",
+    "description": "Convert YAML configuration files into well-formed, XML-escaped XML documents 100% locally in your browser.",
+    "url": "https://safeparse.pages.dev/tools/yaml-to-xml-converter/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "csv-column-extractor-deduper",
+    "name": "CSV Column Extractor, Sorter & Deduper",
+    "category": "Data & Config Converters",
+    "description": "Select specific CSV columns, sort rows numerically or alphabetically, and remove duplicate rows 100% locally in your browser.",
+    "url": "https://safeparse.pages.dev/tools/csv-column-extractor-deduper/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "sql-create-table-generator",
+    "name": "SQL CREATE TABLE Generator",
+    "category": "Data & Config Converters",
+    "description": "Generate PostgreSQL, MySQL, and SQLite CREATE TABLE schemas from JSON arrays or CSV files with inferred column types locally.",
+    "url": "https://safeparse.pages.dev/tools/sql-create-table-generator/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "graphql-formatter-minifier",
+    "name": "GraphQL Formatter & Minifier",
+    "category": "Code, Subtitles & Web Formats",
+    "description": "Pretty-print, indent, or minify GraphQL queries, mutations, fragments, and SDL schemas 100% locally in your browser.",
+    "url": "https://safeparse.pages.dev/tools/graphql-formatter-minifier/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "css-formatter-minifier",
+    "name": "CSS Formatter & Minifier",
+    "category": "Code, Subtitles & Web Formats",
+    "description": "Format messy CSS with clean indentation or minify stylesheets by stripping comments and whitespace 100% locally in your browser.",
+    "url": "https://safeparse.pages.dev/tools/css-formatter-minifier/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "html-formatter-minifier",
+    "name": "HTML Formatter & Minifier",
+    "category": "Code, Subtitles & Web Formats",
+    "description": "Pretty-print HTML with void-tag aware indentation or minify HTML markup 100% locally in your browser.",
+    "url": "https://safeparse.pages.dev/tools/html-formatter-minifier/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "svg-optimizer-data-uri",
+    "name": "SVG Optimizer & Data-URI Encoder",
+    "category": "Code, Subtitles & Web Formats",
+    "description": "Optimize SVG icons by stripping metadata and comments, preview the SVG, and generate CSS background-image data URIs locally.",
+    "url": "https://safeparse.pages.dev/tools/svg-optimizer-data-uri/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "markdown-to-html-converter",
+    "name": "Markdown to HTML Converter",
+    "category": "Code, Subtitles & Web Formats",
+    "description": "Convert Markdown headings, lists, links, blockquotes, and fenced code blocks into clean, semantic HTML locally in your browser.",
+    "url": "https://safeparse.pages.dev/tools/markdown-to-html-converter/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "html-to-markdown-converter",
+    "name": "HTML to Markdown Converter",
+    "category": "Code, Subtitles & Web Formats",
+    "description": "Convert HTML headings, links, lists, bold/italic text, and code blocks into clean Markdown 100% locally in your browser.",
+    "url": "https://safeparse.pages.dev/tools/html-to-markdown-converter/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "markdown-table-generator",
+    "name": "Markdown Table Generator",
+    "category": "Code, Subtitles & Web Formats",
+    "description": "Generate cleanly padded GitHub-Flavored Markdown tables with Left, Center, or Right column alignment from CSV, TSV, or JSON locally.",
+    "url": "https://safeparse.pages.dev/tools/markdown-table-generator/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "cron-next-run-previewer",
+    "name": "Cron Next-Run Schedule Previewer",
+    "category": "Crypto, JWT, Regex & Dev Utilities",
+    "description": "Preview the next 1 to 25 exact execution timestamps for any 5-field cron expression in both UTC and your local timezone.",
+    "url": "https://safeparse.pages.dev/tools/cron-next-run-previewer/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "hmac-sha256-pbkdf2-generator",
+    "name": "HMAC-SHA256 & PBKDF2 WebCrypto Generator",
+    "category": "Crypto, JWT, Regex & Dev Utilities",
+    "description": "Compute HMAC-SHA256/384/512 webhook signatures and derive PBKDF2 keys using the native browser WebCrypto API with zero server uploads.",
+    "url": "https://safeparse.pages.dev/tools/hmac-sha256-pbkdf2-generator/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "webcrypto-keypair-generator",
+    "name": "WebCrypto RSA / ECDSA Keypair Generator",
+    "category": "Crypto, JWT, Regex & Dev Utilities",
+    "description": "Generate cryptographically secure ECDSA (P-256/P-384) and RSA-OAEP (2048/4096-bit) public/private keypairs in PEM format locally via WebCrypto.",
+    "url": "https://safeparse.pages.dev/tools/webcrypto-keypair-generator/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "ipv4-cidr-subnet-calculator",
+    "name": "IPv4 CIDR Subnet Calculator",
+    "category": "Crypto, JWT, Regex & Dev Utilities",
+    "description": "Calculate IPv4 network address, broadcast, subnet mask, wildcard mask, usable host range, binary mask, and check IP membership locally.",
+    "url": "https://safeparse.pages.dev/tools/ipv4-cidr-subnet-calculator/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "chmod-permissions-calculator",
+    "name": "Unix chmod Permissions Calculator",
+    "category": "Crypto, JWT, Regex & Dev Utilities",
+    "description": "Interactive Unix/Linux chmod calculator with Owner/Group/Public checkboxes, Setuid/Setgid/Sticky bits, and bidirectional octal/symbolic sync.",
+    "url": "https://safeparse.pages.dev/tools/chmod-permissions-calculator/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "wcag-color-contrast-converter",
+    "name": "WCAG Color Contrast & Color Converter",
+    "category": "Code, Subtitles & Web Formats",
+    "description": "Check WCAG 2.1 AA/AAA color contrast ratios with live text preview and convert colors between HEX, RGB, and HSL 100% locally.",
+    "url": "https://safeparse.pages.dev/tools/wcag-color-contrast-converter/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "local-qr-code-generator",
+    "name": "Zero-Tracking Local QR Code Generator",
+    "category": "Crypto, JWT, Regex & Dev Utilities",
+    "description": "Generate crisp SVG QR codes for URLs, Wi-Fi, or text 100% locally in your browser with custom colors and error correction—zero tracking.",
+    "url": "https://safeparse.pages.dev/tools/local-qr-code-generator/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "unicode-punycode-inspector",
+    "name": "Unicode & Punycode (IDN) Inspector",
+    "category": "Crypto, JWT, Regex & Dev Utilities",
+    "description": "Inspect Unicode code points (U+XXXX), UTF-8 hex bytes, HTML entities, and encode/decode RFC 3492 Punycode (xn--) domains locally.",
+    "url": "https://safeparse.pages.dev/tools/unicode-punycode-inspector/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "uuid-ulid-nanoid-generator",
+    "name": "UUID v4 / v7, ULID & NanoID Generator",
+    "category": "Crypto, JWT, Regex & Dev Utilities",
+    "description": "Bulk generate 1 to 500 cryptographically random UUID v4, time-ordered UUID v7, ULID, and NanoID identifiers 100% locally.",
+    "url": "https://safeparse.pages.dev/tools/uuid-ulid-nanoid-generator/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "password-entropy-analyzer",
+    "name": "Password Entropy & Strength Analyzer",
+    "category": "Crypto, JWT, Regex & Dev Utilities",
+    "description": "Analyze password entropy bits, Shannon entropy, common pattern warnings, and estimated offline GPU crack time locally without ever sending passwords.",
+    "url": "https://safeparse.pages.dev/tools/password-entropy-analyzer/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "gitignore-generator",
+    "name": ".gitignore Generator",
+    "category": "Code, Subtitles & Web Formats",
+    "description": "Generate clean .gitignore files for Node.js, Python, Go, Rust, macOS, Windows, VSCode, JetBrains, Terraform, and Docker locally.",
+    "url": "https://safeparse.pages.dev/tools/gitignore-generator/"
+  },
+  {
+    "site": "SafeParse",
+    "origin": "https://safeparse.pages.dev",
+    "slug": "robots-txt-generator",
+    "name": "robots.txt & AI Crawler Rule Generator",
+    "category": "Code, Subtitles & Web Formats",
+    "description": "Generate valid robots.txt files with User-agent, Allow, Disallow, and Sitemap directives for Googlebot, GPTBot, ClaudeBot, and CCBot locally.",
+    "url": "https://safeparse.pages.dev/tools/robots-txt-generator/"
+  },
+  {
     "site": "LoanPayoffCalc",
     "origin": "https://loanpayoff.pages.dev",
     "slug": "mortgage-payment-calculator",
@@ -2554,5 +3571,275 @@
     "category": "Income & Rate Math",
     "description": "Split your monthly after-tax take-home pay into 50% Needs, 30% Wants, and 20% Savings & Extra Debt Payoff.",
     "url": "https://loanpayoff.pages.dev/tools/50-30-20-budget-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "biweekly-vs-monthly-extra-payment-calculator",
+    "name": "Biweekly vs Monthly Extra Payment Calculator",
+    "category": "Mortgage & Home",
+    "description": "Compare true biweekly mortgage payments (26 half-payments/year) against adding an equivalent 1/12th or custom extra monthly principal payment.",
+    "url": "https://loanpayoff.pages.dev/tools/biweekly-vs-monthly-extra-payment-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "home-affordability-28-36-calculator",
+    "name": "Home Affordability Calculator (28/36 Rule)",
+    "category": "Mortgage & Home",
+    "description": "Calculate how much house you can afford using the classic 28% front-end housing and 36% back-end total debt-to-income (DTI) lending rule.",
+    "url": "https://loanpayoff.pages.dev/tools/home-affordability-28-36-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "pmi-removal-estimator",
+    "name": "PMI Removal Estimator",
+    "category": "Mortgage & Home",
+    "description": "Estimate the exact month and year you can request PMI removal at 80% LTV or trigger automatic cancellation at 78% LTV under federal HPA rules.",
+    "url": "https://loanpayoff.pages.dev/tools/pmi-removal-estimator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "cash-out-refinance-calculator",
+    "name": "Cash-Out Refinance Calculator",
+    "category": "Mortgage & Home",
+    "description": "Calculate your new monthly mortgage payment, 80% LTV cash-out limit, and lifetime interest impact before tapping home equity with a cash-out refinance.",
+    "url": "https://loanpayoff.pages.dev/tools/cash-out-refinance-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "10-vs-15-vs-30-year-mortgage-calculator",
+    "name": "10 vs 15 vs 30 Year Mortgage Calculator",
+    "category": "Mortgage & Home",
+    "description": "Compare 10-year, 15-year, and 30-year fixed mortgage monthly payments, total lifetime interest, and total loan cost side by side.",
+    "url": "https://loanpayoff.pages.dev/tools/10-vs-15-vs-30-year-mortgage-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "fha-va-loan-calculator",
+    "name": "FHA / VA Loan Payment & Funding Fee Calculator",
+    "category": "Mortgage & Home",
+    "description": "Calculate FHA 1.75% upfront MIP and monthly MIP or VA funding fees, financed loan amounts, and total monthly PITI payments.",
+    "url": "https://loanpayoff.pages.dev/tools/fha-va-loan-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "rent-vs-buy-5-vs-10-year-calculator",
+    "name": "5 vs 10 Year Rent vs Buy Break-Even Calculator",
+    "category": "Mortgage & Home",
+    "description": "Compare 5-year vs 10-year rent vs buy net wealth, factoring home appreciation, rent inflation, 6% selling costs, and invested down payment.",
+    "url": "https://loanpayoff.pages.dev/tools/rent-vs-buy-5-vs-10-year-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "down-payment-savings-calculator",
+    "name": "Down Payment Savings Timeline Calculator",
+    "category": "Mortgage & Home",
+    "description": "Calculate how many months and years it will take to save your target down payment plus closing cost buffer in a high-yield savings account.",
+    "url": "https://loanpayoff.pages.dev/tools/down-payment-savings-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "closing-costs-estimator",
+    "name": "Closing Costs Estimator",
+    "category": "Mortgage & Home",
+    "description": "Itemize lender origination fees, title & escrow charges, prepaid interest, tax/insurance reserves, and seller credits to estimate total cash to close.",
+    "url": "https://loanpayoff.pages.dev/tools/closing-costs-estimator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "mortgage-recast-calculator",
+    "name": "Mortgage Recast Calculator",
+    "category": "Mortgage & Home",
+    "description": "Calculate your new lower monthly mortgage payment, interest savings, and fee break-even after a lump-sum principal recast.",
+    "url": "https://loanpayoff.pages.dev/tools/mortgage-recast-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "capital-gains-home-sale-calculator",
+    "name": "Home Sale Capital Gains Tax Calculator (Section 121)",
+    "category": "Mortgage & Home",
+    "description": "Estimate your capital gains tax on a home sale after the $250,000 / $500,000 IRS Section 121 primary residence exclusion, improvements, and selling costs.",
+    "url": "https://loanpayoff.pages.dev/tools/capital-gains-home-sale-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "rental-cap-rate-cash-on-cash-calculator",
+    "name": "Rental Property Cap Rate & Cash-on-Cash Calculator",
+    "category": "Mortgage & Home",
+    "description": "Analyze any US rental property’s NOI, Cap Rate, Cash-on-Cash return, monthly cash flow, and 1% Rule ratio in seconds.",
+    "url": "https://loanpayoff.pages.dev/tools/rental-cap-rate-cash-on-cash-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "brrrr-deal-analyzer",
+    "name": "BRRRR Deal Analyzer",
+    "category": "Mortgage & Home",
+    "description": "Analyze Buy, Rehab, Rent, Refinance, Repeat (BRRRR) real estate deals: ARV, 75% LTV refi loan, cash left in deal, and post-refi cash flow.",
+    "url": "https://loanpayoff.pages.dev/tools/brrrr-deal-analyzer/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "balance-transfer-break-even-calculator",
+    "name": "0% Balance Transfer Break-Even Calculator",
+    "category": "Debt & Credit Cards",
+    "description": "Calculate the exact break-even month for a 3%–5% balance transfer fee, required monthly payment to clear the promo window, and net interest saved.",
+    "url": "https://loanpayoff.pages.dev/tools/balance-transfer-break-even-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "medical-debt-payment-plan-calculator",
+    "name": "Medical Debt Payment Plan Calculator",
+    "category": "Debt & Credit Cards",
+    "description": "Compare a 0% hospital payment plan with prompt-pay discount against a deferred-interest medical credit card or fixed personal loan.",
+    "url": "https://loanpayoff.pages.dev/tools/medical-debt-payment-plan-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "personal-loan-vs-credit-card-calculator",
+    "name": "Personal Loan vs Credit Card Consolidation Calculator",
+    "category": "Debt & Credit Cards",
+    "description": "Compare keeping high-APR revolving credit cards against consolidating into a fixed-term personal loan with origination fees.",
+    "url": "https://loanpayoff.pages.dev/tools/personal-loan-vs-credit-card-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "car-affordability-20-4-10-calculator",
+    "name": "Car Affordability Calculator (20/4/10 Rule)",
+    "category": "Auto & Student Loans",
+    "description": "Calculate the maximum car price you can afford under the 20/4/10 rule: 20% down, 4-year max loan, and <=10% gross income for total transport.",
+    "url": "https://loanpayoff.pages.dev/tools/car-affordability-20-4-10-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "ev-vs-gas-savings-calculator",
+    "name": "EV vs Gas Fuel & Tax Credit Savings Calculator",
+    "category": "Auto & Student Loans",
+    "description": "Compare electric vehicle vs gas car total ownership cost, factoring the $7,500 EV tax credit, electricity vs gas prices, and maintenance savings.",
+    "url": "https://loanpayoff.pages.dev/tools/ev-vs-gas-savings-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "student-loan-idr-pslf-calculator",
+    "name": "Student Loan IDR & PSLF Estimator",
+    "category": "Auto & Student Loans",
+    "description": "Estimate your monthly income-driven repayment (SAVE or IBR) student loan payment, 10-year PSLF forgiveness, and total paid vs standard 10-year.",
+    "url": "https://loanpayoff.pages.dev/tools/student-loan-idr-pslf-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "401k-employer-match-calculator",
+    "name": "401(k) Employer Match Maximizer",
+    "category": "Retirement & Wealth",
+    "description": "Calculate your exact tiered 401(k) employer match, check if you are leaving free money on the table, and see the 25-year compounded cost.",
+    "url": "https://loanpayoff.pages.dev/tools/401k-employer-match-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "coast-fire-calculator",
+    "name": "Coast FIRE Calculator",
+    "category": "Retirement & Wealth",
+    "description": "Calculate your Coast FIRE number today—the portfolio size that compounds to your full retirement target by age 65 without adding another dollar.",
+    "url": "https://loanpayoff.pages.dev/tools/coast-fire-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "barista-fire-calculator",
+    "name": "Barista FIRE Calculator",
+    "category": "Retirement & Wealth",
+    "description": "Calculate your Barista FIRE number when part-time income covers part of your living expenses, shrinking your required retirement portfolio.",
+    "url": "https://loanpayoff.pages.dev/tools/barista-fire-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "drip-dividend-calculator",
+    "name": "DRIP Dividend Reinvestment Calculator",
+    "category": "Retirement & Wealth",
+    "description": "Project your portfolio growth and future passive dividend income with DRIP (Dividend Reinvestment Plan) turned on vs taking dividends in cash.",
+    "url": "https://loanpayoff.pages.dev/tools/drip-dividend-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "rule-of-72-calculator",
+    "name": "Rule of 72 Doubling Time Calculator",
+    "category": "Retirement & Wealth",
+    "description": "Calculate how many years it takes your money to double using the Rule of 72 vs exact logarithmic compounding, plus 2x, 4x, and 8x milestones.",
+    "url": "https://loanpayoff.pages.dev/tools/rule-of-72-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "net-worth-debt-to-asset-calculator",
+    "name": "Net Worth & Debt-to-Asset Calculator",
+    "category": "Retirement & Wealth",
+    "description": "Calculate your total net worth, liquid net worth (excluding home equity), and debt-to-asset solvency ratio 100% privately in your browser.",
+    "url": "https://loanpayoff.pages.dev/tools/net-worth-debt-to-asset-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "529-college-savings-calculator",
+    "name": "529 College Savings Calculator",
+    "category": "Retirement & Wealth",
+    "description": "Project your 529 college savings balance at age 18, compare against inflated 4-year tuition costs, and see your funding percentage.",
+    "url": "https://loanpayoff.pages.dev/tools/529-college-savings-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "social-security-break-even-calculator",
+    "name": "Social Security 62 vs 67 vs 70 Break-Even Calculator",
+    "category": "Retirement & Wealth",
+    "description": "Compare claiming Social Security at age 62, 67 (FRA), or 70 with annual COLA to find your exact cumulative lifetime break-even ages.",
+    "url": "https://loanpayoff.pages.dev/tools/social-security-break-even-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "hsa-triple-tax-calculator",
+    "name": "HSA Triple Tax Advantage Calculator",
+    "category": "Retirement & Wealth",
+    "description": "Calculate your Health Savings Account (HSA) tax-free growth, annual federal + FICA tax savings, and lifetime triple-tax advantage.",
+    "url": "https://loanpayoff.pages.dev/tools/hsa-triple-tax-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "overtime-bonus-tax-calculator",
+    "name": "Overtime & Bonus Paycheck Tax Withholding Calculator",
+    "category": "Income & Rate Math",
+    "description": "Estimate federal 22% supplemental withholding, 7.65% FICA, state tax, and net take-home pay on your overtime hours or cash bonus.",
+    "url": "https://loanpayoff.pages.dev/tools/overtime-bonus-tax-calculator/"
+  },
+  {
+    "site": "LoanPayoffCalc",
+    "origin": "https://loanpayoff.pages.dev",
+    "slug": "daily-habit-compound-cost-calculator",
+    "name": "Daily Habit Compound Cost Calculator",
+    "category": "Income & Rate Math",
+    "description": "Calculate the true 10, 20, and 30-year compounded opportunity cost of a daily $5–$15 habit if invested instead.",
+    "url": "https://loanpayoff.pages.dev/tools/daily-habit-compound-cost-calculator/"
   }
 ]

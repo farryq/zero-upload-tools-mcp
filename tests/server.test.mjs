@@ -8,8 +8,8 @@ import { buildLoanCalculatorUrl, findLocalTools, handleRequest, redactSensitiveT
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const index = JSON.parse(fs.readFileSync(path.resolve(__dirname, '../data/tools-index.json'), 'utf8'));
 
-test('tools-index covers all 5 sites and 284 tools', () => {
-  assert.equal(index.length, 284);
+test('tools-index covers all 5 sites and 427 tools', () => {
+  assert.equal(index.length, 427);
   const sites = new Set(index.map((t) => t.site));
   assert.deepEqual([...sites].sort(), ['1099Calc', 'ListingPix', 'LoanPayoffCalc', 'NoUploadPDF', 'SafeParse']);
 });
