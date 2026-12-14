@@ -4,6 +4,22 @@ A lightweight, zero-dependency **Model Context Protocol (MCP)** server and open 
 
 **Live Searchable Portal:** https://farryq.github.io/zero-upload-tools-mcp/
 
+## Single-Purpose Viral Web Utilities (`*.qufengyu.com`)
+
+Fast, zero-login, single-focus web tools built for developers, creators, and remote teams:
+
+| Tool | Core Focus | Live URL |
+|---|---|---|
+| **GoLink** | Free URL shortener, custom aliases, downloadable QR codes & real-time click analytics | https://go.qufengyu.com/ |
+| **SnapCode** | 2x Retina code & terminal screenshots with language-aware highlighting & 1-click PNG copy | https://snap.qufengyu.com/ |
+| **TimeSync** | Visual 24-hour global timezone overlap finder, shareable auto-converting link & `.ics` invite | https://meet.qufengyu.com/ |
+| **DiffSnap** | Private side-by-side text/JSON/code diff with JSON key sorting, `.diff` patch & URL-hash sharing | https://diff.qufengyu.com/ |
+
+## Microsoft Edge Add-ons (Published & Live)
+
+- **NoUploadPDF — Private Offline PDF Tools**: https://microsoftedge.microsoft.com/addons/detail/igodimfmilkbnlobhcjbmaemdipelkfc
+- **SafeParse — Redact PII & API Keys Before AI**: https://microsoftedge.microsoft.com/addons/detail/bfnlgppcecohiedokmabmhehfnmiiocm
+
 ## Live Privacy-First Tool Suites
 
 | Suite | Tools | Focus | Live URL | `llms.txt` |
